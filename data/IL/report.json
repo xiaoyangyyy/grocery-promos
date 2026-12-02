@@ -1,0 +1,126 @@
+{
+  "ok": [
+    {
+      "chain": "shufersal",
+      "skipped": true
+    },
+    {
+      "chain": "wolt",
+      "files": 37,
+      "rows": 23897,
+      "names": 6441,
+      "stores": 37,
+      "path": "D:\\555\\grocery-promos\\data\\IL\\wolt.csv.gz"
+    },
+    {
+      "chain": "rami-levy",
+      "skipped": true
+    },
+    {
+      "chain": "tiv-taam",
+      "skipped": true
+    },
+    {
+      "chain": "yochananof",
+      "skipped": true
+    },
+    {
+      "chain": "osher-ad",
+      "skipped": true
+    },
+    {
+      "chain": "dor-alon",
+      "skipped": true
+    },
+    {
+      "chain": "keshet-teamim",
+      "skipped": true
+    },
+    {
+      "chain": "super-cofix",
+      "skipped": true
+    },
+    {
+      "chain": "politzer",
+      "skipped": true
+    },
+    {
+      "chain": "stop-market",
+      "skipped": true
+    },
+    {
+      "chain": "fresh-market",
+      "skipped": true
+    },
+    {
+      "chain": "salach-dabach",
+      "skipped": true
+    },
+    {
+      "chain": "super-yuda",
+      "skipped": true
+    },
+    {
+      "chain": "yellow",
+      "skipped": true
+    }
+  ],
+  "fail": [
+    {
+      "chain": "carrefour",
+      "error": "GET https://prices.carrefour.co.il/ failed after 3 attempts: _ssl.c:985: The handshake operation timed out"
+    },
+    {
+      "chain": "hatzi-hinam",
+      "error": "GET https://shop.hazi-hinam.co.il/Prices -> HTTP 403"
+    },
+    {
+      "chain": "super-bareket",
+      "error": "POST https://superbareket.binaprojects.com/MainIO_Hok.aspx failed after 3 attempts: _ssl.c:985: The handshake operation timed out"
+    },
+    {
+      "chain": "king-store",
+      "error": "POST https://kingstore.binaprojects.com/MainIO_Hok.aspx failed after 3 attempts: _ssl.c:985: The handshake operation timed out"
+    },
+    {
+      "chain": "maayan-2000",
+      "error": "POST https://maayan2000.binaprojects.com/MainIO_Hok.aspx failed after 3 attempts: _ssl.c:985: The handshake operation timed out"
+    },
+    {
+      "chain": "meshnat-yosef",
+      "error": "POST https://ktshivuk.binaprojects.com/MainIO_Hok.aspx failed after 3 attempts: _ssl.c:985: The handshake operation timed out"
+    },
+    {
+      "chain": "shefa-birkat-hashem",
+      "error": "POST https://shefabirkathashem.binaprojects.com/MainIO_Hok.aspx failed after 3 attempts: _ssl.c:985: The handshake operation timed out"
+    },
+    {
+      "chain": "shuk-hayir",
+      "error": "POST https://shuk-hayir.binaprojects.com/MainIO_Hok.aspx failed after 3 attempts: _ssl.c:985: The handshake operation timed out"
+    },
+    {
+      "chain": "super-sapir",
+      "error": "POST https://supersapir.binaprojects.com/MainIO_Hok.aspx failed after 3 attempts: _ssl.c:985: The handshake operation timed out"
+    },
+    {
+      "chain": "zol-vebegadol",
+      "error": "POST https://zolvebegadol.binaprojects.com/MainIO_Hok.aspx failed after 3 attempts: EOF occurred in violation of protocol (_ssl.c:1002)"
+    },
+    {
+      "chain": "city-market",
+      "error": "POST https://citymarketkiryatgat.binaprojects.com/MainIO_Hok.aspx failed after 3 attempts: EOF occurred in violation of protocol (_ssl.c:1002)"
+    },
+    {
+      "chain": "victory",
+      "error": "GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: EOF occurred in violation of protocol (_ssl.c:1002)"
+    },
+    {
+      "chain": "mahsanei-hashuk",
+      "error": "GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: EOF occurred in violation of protocol (_ssl.c:1002)"
+    },
+    {
+      "chain": "het-cohen",
+      "error": "GET https://laibcatalog.co.il/webapi/api/getfiles failed after 3 attempts: _ssl.c:985: The handshake operation timed out"
+    }
+  ]
+}

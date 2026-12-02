@@ -1,0 +1,17 @@
+[
+  {
+    "country": "AR",
+    "status": 403,
+    "url": "https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios"
+  },
+  {
+    "country": "MX",
+    "status": 403,
+    "url": "https://repodatos.atdt.gob.mx/api_update/profeco/programa_quien_es_quien_precios_2026/b07_2026_q1.csv"
+  },
+  {
+    "country": "GR_posokanei",
+    "status": 403,
+    "url": "https://api.posokanei.gov.gr/meta/stats"
+  }
+]
