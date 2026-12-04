@@ -2114,3 +2114,167 @@
 {"step": "fi_done", "at": "2026-12-02T16:46:24Z", "table": "011", "rows": 30141}
 {"step": "fi_done", "at": "2026-12-02T16:46:27Z", "table": "11xx", "rows": 1241}
 {"step": "si_done", "at": "2026-12-02T16:51:45Z", "rows": 54304}
+{"step": "sg_done", "at": "2026-12-04T03:58:17Z", "monthly_rows": 5000, "annual_rows": 0}
+{"step": "gb_done", "at": "2026-12-04T03:58:18Z", "rows": 35664}
+{"step": "pk_done", "at": "2026-12-04T03:58:20Z", "weekly_rows": 1071, "monthly_rows": 1122}
+{"step": "sg_done", "at": "2026-12-04T03:59:40Z", "monthly_rows": 9938, "annual_rows": 0, "products": 89}
+{"step": "sa_done", "at": "2026-12-04T04:01:16Z", "rows": 506}
+{"step": "nz_done", "at": "2026-12-04T04:02:27Z", "rows": 27207}
+{"step": "ge_progress", "at": "2026-12-04T04:42:47Z", "index": 0, "rows": 83}
+{"step": "ge_progress", "at": "2026-12-04T04:43:04Z", "index": 25, "rows": 2110}
+{"step": "ge_progress", "at": "2026-12-04T04:43:22Z", "index": 50, "rows": 4144}
+{"step": "ge_progress", "at": "2026-12-04T04:43:39Z", "index": 75, "rows": 6130}
+{"step": "ge_progress", "at": "2026-12-04T04:43:57Z", "index": 100, "rows": 8138}
+{"step": "ge_done", "at": "2026-12-04T04:43:57Z", "products": 101, "rows": 8138}
+{"step": "kz_file", "at": "2026-12-04T04:46:07Z", "month": "2023-12-01", "rows": 1545}
+{"step": "kz_file", "at": "2026-12-04T04:46:08Z", "month": "2024-01-01", "rows": 3050}
+{"step": "kz_file", "at": "2026-12-04T04:46:10Z", "month": "2024-02-01", "rows": 4556}
+{"step": "kz_file", "at": "2026-12-04T04:46:12Z", "month": "2022-10-01", "rows": 6123}
+{"step": "kz_file", "at": "2026-12-04T04:46:14Z", "month": "2024-03-01", "rows": 7629}
+{"step": "kz_file", "at": "2026-12-04T04:46:16Z", "month": "2024-04-01", "rows": 9136}
+{"step": "kz_file", "at": "2026-12-04T04:46:18Z", "month": "2024-06-01", "rows": 10611}
+{"step": "kz_file", "at": "2026-12-04T04:46:20Z", "month": "2024-05-01", "rows": 12086}
+{"step": "kz_file", "at": "2026-12-04T04:46:22Z", "month": "2024-07-01", "rows": 13561}
+{"step": "kz_file", "at": "2026-12-04T04:46:24Z", "month": "2024-08-01", "rows": 15036}
+{"step": "kz_file", "at": "2026-12-04T04:46:26Z", "month": "2024-09-01", "rows": 16526}
+{"step": "kz_file", "at": "2026-12-04T04:46:28Z", "month": "2024-10-01", "rows": 18011}
+{"step": "kz_file", "at": "2026-12-04T04:46:30Z", "month": "2024-11-01", "rows": 19527}
+{"step": "kz_file", "at": "2026-12-04T04:46:32Z", "month": "2024-12-01", "rows": 21044}
+{"step": "kz_file", "at": "2026-12-04T04:46:34Z", "month": "2025-12-01", "rows": 22535}
+{"step": "kz_file", "at": "2026-12-04T04:46:36Z", "month": "2025-01-01", "rows": 24031}
+{"step": "kz_file", "at": "2026-12-04T04:46:38Z", "month": "2026-01-01", "rows": 24031}
+{"step": "kz_file", "at": "2026-12-04T04:46:40Z", "month": "2025-02-01", "rows": 25561}
+{"step": "kz_file", "at": "2026-12-04T04:46:42Z", "month": "2026-02-01", "rows": 25561}
+{"step": "kz_file", "at": "2026-12-04T04:46:44Z", "month": "2025-07-01", "rows": 27088}
+{"step": "kz_file", "at": "2026-12-04T04:46:46Z", "month": "2026-07-01", "rows": 27089}
+{"step": "kz_file", "at": "2026-12-04T04:46:47Z", "month": "2025-03-01", "rows": 28626}
+{"step": "kz_file", "at": "2026-12-04T04:46:50Z", "month": "2026-03-01", "rows": 28626}
+{"step": "kz_file", "at": "2026-12-04T04:46:52Z", "month": "2025-04-01", "rows": 30174}
+{"step": "kz_file", "at": "2026-12-04T04:46:55Z", "month": "2026-04-01", "rows": 30174}
+{"step": "kz_file", "at": "2026-12-04T04:46:56Z", "month": "2025-05-01", "rows": 31694}
+{"step": "kz_file", "at": "2026-12-04T04:46:59Z", "month": "2026-05-01", "rows": 31694}
+{"step": "kz_file", "at": "2026-12-04T04:47:01Z", "month": "2025-06-01", "rows": 33219}
+{"step": "kz_file", "at": "2026-12-04T04:47:03Z", "month": "2026-06-01", "rows": 33220}
+{"step": "kz_file", "at": "2026-12-04T04:47:04Z", "month": "2025-08-01", "rows": 34744}
+{"step": "kz_file", "at": "2026-12-04T04:47:07Z", "month": "2026-08-01", "rows": 34745}
+{"step": "kz_file", "at": "2026-12-04T04:47:09Z", "month": "2025-09-01", "rows": 36286}
+{"step": "kz_file", "at": "2026-12-04T04:47:10Z", "month": "2026-09-01", "rows": 36287}
+{"step": "kz_file", "at": "2026-12-04T04:47:12Z", "month": "2025-10-01", "rows": 37777}
+{"step": "kz_file", "at": "2026-12-04T04:47:14Z", "month": "2026-10-01", "rows": 37778}
+{"step": "kz_file", "at": "2026-12-04T04:47:16Z", "month": "2025-11-01", "rows": 39269}
+{"step": "kz_file", "at": "2026-12-04T04:47:18Z", "month": "2022-11-01", "rows": 40849}
+{"step": "kz_file", "at": "2026-12-04T04:47:20Z", "month": "2022-12-01", "rows": 42423}
+{"step": "kz_file", "at": "2026-12-04T04:47:22Z", "month": "2023-01-01", "rows": 43973}
+{"step": "kz_file", "at": "2026-12-04T04:47:24Z", "month": "2023-02-01", "rows": 45515}
+{"step": "kz_file", "at": "2026-12-04T04:47:25Z", "month": "2023-03-01", "rows": 47056}
+{"step": "kz_file", "at": "2026-12-04T04:47:27Z", "month": "2023-04-01", "rows": 48597}
+{"step": "kz_file", "at": "2026-12-04T04:47:29Z", "month": "2023-05-01", "rows": 50106}
+{"step": "kz_file", "at": "2026-12-04T04:47:31Z", "month": "2023-06-01", "rows": 51618}
+{"step": "kz_file", "at": "2026-12-04T04:47:33Z", "month": "2023-07-01", "rows": 53130}
+{"step": "kz_file", "at": "2026-12-04T04:47:35Z", "month": "2023-08-01", "rows": 54642}
+{"step": "kz_file", "at": "2026-12-04T04:47:37Z", "month": "2023-09-01", "rows": 56170}
+{"step": "kz_file", "at": "2026-12-04T04:47:39Z", "month": "2023-10-01", "rows": 57700}
+{"step": "kz_file", "at": "2026-12-04T04:47:40Z", "month": "2023-11-01", "rows": 59243}
+{"step": "kz_done", "at": "2026-12-04T04:47:41Z", "files": 49, "rows": 59243}
+{"step": "kz_file", "at": "2026-12-04T04:48:55Z", "month": "2023-12-01", "rows": 2742}
+{"step": "kz_file", "at": "2026-12-04T04:48:57Z", "month": "2024-01-01", "rows": 5444}
+{"step": "kz_file", "at": "2026-12-04T04:48:59Z", "month": "2024-02-01", "rows": 8147}
+{"step": "kz_file", "at": "2026-12-04T04:49:01Z", "month": "2022-10-01", "rows": 10915}
+{"step": "kz_file", "at": "2026-12-04T04:49:03Z", "month": "2024-03-01", "rows": 13618}
+{"step": "kz_file", "at": "2026-12-04T04:49:05Z", "month": "2024-04-01", "rows": 16323}
+{"step": "kz_file", "at": "2026-12-04T04:49:07Z", "month": "2024-06-01", "rows": 18995}
+{"step": "kz_file", "at": "2026-12-04T04:49:09Z", "month": "2024-05-01", "rows": 21668}
+{"step": "kz_file", "at": "2026-12-04T04:49:11Z", "month": "2024-07-01", "rows": 24340}
+{"step": "kz_file", "at": "2026-12-04T04:49:12Z", "month": "2024-08-01", "rows": 27012}
+{"step": "kz_file", "at": "2026-12-04T04:49:14Z", "month": "2024-09-01", "rows": 29699}
+{"step": "kz_file", "at": "2026-12-04T04:49:16Z", "month": "2024-10-01", "rows": 32381}
+{"step": "kz_file", "at": "2026-12-04T04:49:18Z", "month": "2024-11-01", "rows": 35094}
+{"step": "kz_file", "at": "2026-12-04T04:49:20Z", "month": "2024-12-01", "rows": 37808}
+{"step": "kz_file", "at": "2026-12-04T04:49:22Z", "month": "2025-12-01", "rows": 40494}
+{"step": "kz_file", "at": "2026-12-04T04:49:24Z", "month": "2025-01-01", "rows": 43185}
+{"step": "kz_file", "at": "2026-12-04T04:49:26Z", "month": "2026-01-01", "rows": 45755}
+{"step": "kz_file", "at": "2026-12-04T04:49:28Z", "month": "2025-02-01", "rows": 48480}
+{"step": "kz_file", "at": "2026-12-04T04:49:29Z", "month": "2026-02-01", "rows": 51029}
+{"step": "kz_file", "at": "2026-12-04T04:49:31Z", "month": "2025-07-01", "rows": 53751}
+{"step": "kz_file", "at": "2026-12-04T04:49:33Z", "month": "2026-07-01", "rows": 56273}
+{"step": "kz_file", "at": "2026-12-04T04:49:35Z", "month": "2025-03-01", "rows": 59005}
+{"step": "kz_file", "at": "2026-12-04T04:49:38Z", "month": "2026-03-01", "rows": 61555}
+{"step": "kz_file", "at": "2026-12-04T04:49:40Z", "month": "2025-04-01", "rows": 64298}
+{"step": "kz_file", "at": "2026-12-04T04:49:43Z", "month": "2026-04-01", "rows": 66849}
+{"step": "kz_file", "at": "2026-12-04T04:49:45Z", "month": "2025-05-01", "rows": 69564}
+{"step": "kz_file", "at": "2026-12-04T04:49:47Z", "month": "2026-05-01", "rows": 72086}
+{"step": "kz_file", "at": "2026-12-04T04:49:49Z", "month": "2025-06-01", "rows": 74806}
+{"step": "kz_file", "at": "2026-12-04T04:49:51Z", "month": "2026-06-01", "rows": 77328}
+{"step": "kz_file", "at": "2026-12-04T04:49:53Z", "month": "2025-08-01", "rows": 80047}
+{"step": "kz_file", "at": "2026-12-04T04:49:55Z", "month": "2026-08-01", "rows": 82568}
+{"step": "kz_file", "at": "2026-12-04T04:49:57Z", "month": "2025-09-01", "rows": 85304}
+{"step": "kz_file", "at": "2026-12-04T04:49:59Z", "month": "2026-09-01", "rows": 87804}
+{"step": "kz_file", "at": "2026-12-04T04:50:01Z", "month": "2025-10-01", "rows": 90489}
+{"step": "kz_file", "at": "2026-12-04T04:50:03Z", "month": "2026-10-01", "rows": 93006}
+{"step": "kz_file", "at": "2026-12-04T04:50:04Z", "month": "2025-11-01", "rows": 95692}
+{"step": "kz_file", "at": "2026-12-04T04:50:06Z", "month": "2022-11-01", "rows": 98473}
+{"step": "kz_file", "at": "2026-12-04T04:50:08Z", "month": "2022-12-01", "rows": 101247}
+{"step": "kz_file", "at": "2026-12-04T04:50:10Z", "month": "2023-01-01", "rows": 103997}
+{"step": "kz_file", "at": "2026-12-04T04:50:12Z", "month": "2023-02-01", "rows": 106738}
+{"step": "kz_file", "at": "2026-12-04T04:50:14Z", "month": "2023-03-01", "rows": 109477}
+{"step": "kz_file", "at": "2026-12-04T04:50:16Z", "month": "2023-04-01", "rows": 112216}
+{"step": "kz_file", "at": "2026-12-04T04:50:18Z", "month": "2023-05-01", "rows": 114923}
+{"step": "kz_file", "at": "2026-12-04T04:50:20Z", "month": "2023-06-01", "rows": 117632}
+{"step": "kz_file", "at": "2026-12-04T04:50:21Z", "month": "2023-07-01", "rows": 120341}
+{"step": "kz_file", "at": "2026-12-04T04:50:23Z", "month": "2023-08-01", "rows": 123050}
+{"step": "kz_file", "at": "2026-12-04T04:50:25Z", "month": "2023-09-01", "rows": 125775}
+{"step": "kz_file", "at": "2026-12-04T04:50:27Z", "month": "2023-10-01", "rows": 128502}
+{"step": "kz_file", "at": "2026-12-04T04:50:29Z", "month": "2023-11-01", "rows": 131242}
+{"step": "kz_done", "at": "2026-12-04T04:50:29Z", "files": 49, "rows": 131242}
+{"step": "ng_file", "at": "2026-12-04T04:54:46Z", "id": "1146", "books": 0, "kept": 0, "added": 0}
+{"step": "ng_file", "at": "2026-12-04T04:54:46Z", "id": "1147", "books": 1, "kept": 129, "added": 129}
+{"step": "ng_file", "at": "2026-12-04T04:54:48Z", "id": "1150", "books": 0, "kept": 129, "added": 0}
+{"step": "ng_file", "at": "2026-12-04T04:54:49Z", "id": "1151", "books": 1, "kept": 215, "added": 86}
+{"step": "ng_file", "at": "2026-12-04T04:54:52Z", "id": "1228", "books": 0, "kept": 215, "added": 0}
+{"step": "ng_file", "at": "2026-12-04T04:54:55Z", "id": "1229", "books": 0, "kept": 215, "added": 0}
+{"step": "ng_file", "at": "2026-12-04T04:54:56Z", "id": "1230", "books": 1, "kept": 309, "added": 95}
+{"step": "ng_file", "at": "2026-12-04T04:54:56Z", "id": "1231", "books": 1, "kept": 420, "added": 111}
+{"step": "ng_file", "at": "2026-12-04T04:54:57Z", "id": "1239", "books": 1, "kept": 490, "added": 70}
+{"step": "ng_file", "at": "2026-12-04T04:54:58Z", "id": "1240", "books": 1, "kept": 517, "added": 111}
+{"step": "ng_file", "at": "2026-12-04T04:55:02Z", "id": "1282", "books": 1, "kept": 838, "added": 363}
+{"step": "ng_file", "at": "2026-12-04T04:55:05Z", "id": "1283", "books": 1, "kept": 1159, "added": 321}
+{"step": "ng_file", "at": "2026-12-04T04:55:07Z", "id": "1284", "books": 1, "kept": 1480, "added": 321}
+{"step": "ng_file", "at": "2026-12-04T04:55:11Z", "id": "1310", "books": 2, "kept": 2122, "added": 684}
+{"step": "ng_file", "at": "2026-12-04T04:55:14Z", "id": "1319", "books": 1, "kept": 2442, "added": 321}
+{"step": "ng_file", "at": "2026-12-04T04:55:18Z", "id": "1343", "books": 1, "kept": 2762, "added": 320}
+{"step": "ng_file", "at": "2026-12-04T04:55:21Z", "id": "1356", "books": 1, "kept": 3057, "added": 320}
+{"step": "ng_file", "at": "2026-12-04T04:55:24Z", "id": "1365", "books": 1, "kept": 3351, "added": 295}
+{"step": "ng_file", "at": "2026-12-04T04:55:27Z", "id": "1379", "books": 1, "kept": 3645, "added": 336}
+{"step": "ng_file", "at": "2026-12-04T04:55:30Z", "id": "1401", "books": 1, "kept": 3939, "added": 336}
+{"step": "ng_file", "at": "2026-12-04T04:55:33Z", "id": "1415", "books": 1, "kept": 4233, "added": 336}
+{"step": "ng_file", "at": "2026-12-04T04:55:35Z", "id": "1427", "books": 1, "kept": 4527, "added": 294}
+{"step": "ng_done", "at": "2026-12-04T04:55:36Z", "files": 22, "rows": 4527}
+{"step": "az_done", "at": "2026-12-04T04:57:40Z", "rows": 2967, "years": ["2020", "2021", "2022", "2023", "2024", "2025"]}
+{"step": "kg_monthly", "at": "2026-12-04T05:01:35Z", "rows": 96660}
+{"step": "kg_annual", "at": "2026-12-04T05:01:36Z", "kind": "food", "rows": 144}
+{"step": "kg_annual", "at": "2026-12-04T05:01:37Z", "kind": "non-food", "rows": 252}
+{"step": "kg_done", "at": "2026-12-04T05:01:37Z", "monthly": 96660, "annual": 252}
+{"step": "kg_cities", "at": "2026-12-04T05:02:46Z", "rows": 282517}
+{"step": "uz_file", "at": "2026-12-04T05:18:49Z", "id": "1329", "region": "Uzbekistan", "rows": 2797}
+{"step": "uz_file", "at": "2026-12-04T05:18:50Z", "id": "1327", "region": "Uzbekistan", "rows": 5719}
+{"step": "uz_file", "at": "2026-12-04T05:18:51Z", "id": "3771", "region": "Andijan", "rows": 5737}
+{"step": "uz_file", "at": "2026-12-04T05:18:51Z", "id": "3772", "region": "Bukhara", "rows": 5764}
+{"step": "uz_file", "at": "2026-12-04T05:18:52Z", "id": "3773", "region": "Jizzakh", "rows": 5756}
+{"step": "uz_file", "at": "2026-12-04T05:18:52Z", "id": "3774", "region": "Kashkadarya", "rows": 5662}
+{"step": "uz_file", "at": "2026-12-04T05:18:53Z", "id": "3775", "region": "Navoi", "rows": 5777}
+{"step": "uz_file", "at": "2026-12-04T05:18:53Z", "id": "3776", "region": "Namangan", "rows": 5751}
+{"step": "uz_file", "at": "2026-12-04T05:18:54Z", "id": "3777", "region": "Samarkand", "rows": 5750}
+{"step": "uz_file", "at": "2026-12-04T05:18:54Z", "id": "3778", "region": "Surkhandarya", "rows": 5698}
+{"step": "uz_file", "at": "2026-12-04T05:18:55Z", "id": "3779", "region": "Sirdarya", "rows": 5535}
+{"step": "uz_file", "at": "2026-12-04T05:18:56Z", "id": "3780", "region": "Tashkent city", "rows": 5481}
+{"step": "uz_file", "at": "2026-12-04T05:18:56Z", "id": "3781", "region": "Tashkent region", "rows": 5759}
+{"step": "uz_file", "at": "2026-12-04T05:18:57Z", "id": "3782", "region": "Fergana", "rows": 5770}
+{"step": "uz_file", "at": "2026-12-04T05:18:57Z", "id": "3783", "region": "Khorezm", "rows": 5802}
+{"step": "uz_file", "at": "2026-12-04T05:18:58Z", "id": "3784", "region": "Karakalpakstan", "rows": 5516}
+{"step": "uz_done", "at": "2026-12-04T05:18:58Z", "files": 16, "rows": 88274}
+{"step": "mn_done", "at": "2026-12-04T05:20:42Z", "rows": 179405, "months": 191}
+{"step": "mn_skip", "at": "2026-12-04T05:21:31Z"}
+{"step": "mn_weekly_file", "at": "2026-12-04T05:21:33Z", "table": "DT_NSO_0300_010V5.px", "rows": 29301}
+{"step": "mn_weekly_file", "at": "2026-12-04T05:21:34Z", "table": "DT_NSO_0600_001V4.px", "rows": 38271}
+{"step": "mn_weekly_done", "at": "2026-12-04T05:21:34Z", "rows": 38271}
+{"step": "br_done", "at": "2026-12-04T05:35:28Z", "rows": 11929}
