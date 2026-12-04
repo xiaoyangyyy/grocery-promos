@@ -2312,3 +2312,1005 @@
 {"step": "dk_table", "at": "2026-12-04T08:43:00Z", "table": "ENERGI3", "rows": 69}
 {"step": "dk_done", "at": "2026-12-04T08:43:00Z", "rows": 184}
 {"step": "hk_done", "at": "2026-12-04T08:47:32Z", "rows": 447}
+{"step": "au_qld_files", "at": "2026-12-04T09:31:41Z", "files": 96}
+{"step": "br_anp_files", "at": "2026-12-04T09:31:45Z", "files": 89}
+{"step": "au_qld_files", "at": "2026-12-04T09:33:47Z", "files": 96}
+{"step": "br_anp_files", "at": "2026-12-04T09:33:49Z", "files": 89}
+{"step": "us_eia_done", "at": "2026-12-04T09:33:55Z", "rows": 425626}
+{"step": "au_qld_done", "at": "2026-12-04T09:33:57Z", "period": "2018-12", "rows": 66276}
+{"step": "au_qld_done", "at": "2026-12-04T09:34:07Z", "period": "2019-01", "rows": 47002}
+{"step": "au_qld_done", "at": "2026-12-04T09:34:17Z", "period": "2019-02", "rows": 53612}
+{"step": "au_qld_done", "at": "2026-12-04T09:34:25Z", "period": "2019-03", "rows": 49635}
+{"step": "au_qld_done", "at": "2026-12-04T09:34:31Z", "period": "2019-04", "rows": 48892}
+{"step": "au_qld_done", "at": "2026-12-04T09:34:39Z", "period": "2019-05", "rows": 63257}
+{"step": "au_qld_done", "at": "2026-12-04T09:34:47Z", "period": "2019-06", "rows": 81008}
+{"step": "au_qld_done", "at": "2026-12-04T09:34:56Z", "period": "2019-07", "rows": 77805}
+{"step": "br_anp_done", "at": "2026-12-04T09:35:01Z", "file": "ca-2004-01", "rows": 112525}
+{"step": "au_qld_done", "at": "2026-12-04T09:35:04Z", "period": "2019-08", "rows": 73994}
+{"step": "au_qld_done", "at": "2026-12-04T09:35:11Z", "period": "2019-09", "rows": 67075}
+{"step": "br_anp_done", "at": "2026-12-04T09:35:17Z", "file": "ca-2004-02", "rows": 20468}
+{"step": "au_qld_done", "at": "2026-12-04T09:35:20Z", "period": "2019-10", "rows": 90353}
+{"step": "au_qld_done", "at": "2026-12-04T09:35:30Z", "period": "2019-11", "rows": 97099}
+{"step": "au_qld_done", "at": "2026-12-04T09:35:39Z", "period": "2019-12", "rows": 76018}
+{"step": "au_qld_done", "at": "2026-12-04T09:35:47Z", "period": "2020-01", "rows": 76581}
+{"step": "au_qld_done", "at": "2026-12-04T09:35:55Z", "period": "2020-02", "rows": 81482}
+{"step": "au_qld_done", "at": "2026-12-04T09:36:04Z", "period": "2020-03", "rows": 73662}
+{"step": "au_qld_done", "at": "2026-12-04T09:36:11Z", "period": "2020-04", "rows": 71192}
+{"step": "au_qld_done", "at": "2026-12-04T09:36:17Z", "period": "2020-05", "rows": 49023}
+{"step": "br_anp_fail", "at": "2026-12-04T09:36:25Z", "file": "ca-2005-01", "error": "UnicodeDecodeError", "detail": "'charmap' codec can't decode byte 0x90 in position 160: character maps to <undefined>"}
+{"step": "au_qld_done", "at": "2026-12-04T09:36:26Z", "period": "2020-06", "rows": 65717}
+{"step": "au_qld_done", "at": "2026-12-04T09:36:34Z", "period": "2020-07", "rows": 75416}
+{"step": "au_qld_done", "at": "2026-12-04T09:36:43Z", "period": "2020-08", "rows": 74714}
+{"step": "au_qld_done", "at": "2026-12-04T09:36:52Z", "period": "2020-09", "rows": 72314}
+{"step": "au_qld_done", "at": "2026-12-04T09:37:02Z", "period": "2020-10", "rows": 70850}
+{"step": "au_qld_done", "at": "2026-12-04T09:37:16Z", "period": "2020-11", "rows": 72294}
+{"step": "br_anp_files", "at": "2026-12-04T09:37:24Z", "files": 89}
+{"step": "au_qld_done", "at": "2026-12-04T09:37:27Z", "period": "2020-12", "rows": 76853}
+{"step": "au_qld_done", "at": "2026-12-04T09:37:36Z", "period": "2021-01", "rows": 77565}
+{"step": "au_qld_done", "at": "2026-12-04T09:37:44Z", "period": "2021-02", "rows": 67916}
+{"step": "au_qld_done", "at": "2026-12-04T09:37:52Z", "period": "2021-03", "rows": 58365}
+{"step": "au_qld_done", "at": "2026-12-04T09:38:01Z", "period": "2021-04", "rows": 66257}
+{"step": "au_qld_done", "at": "2026-12-04T09:38:08Z", "period": "2021-05", "rows": 67260}
+{"step": "au_qld_done", "at": "2026-12-04T09:38:16Z", "period": "2021-06", "rows": 67909}
+{"step": "au_qld_done", "at": "2026-12-04T09:38:25Z", "period": "2021-07", "rows": 70741}
+{"step": "au_qld_done", "at": "2026-12-04T09:38:32Z", "period": "2021-08", "rows": 64594}
+{"step": "au_qld_done", "at": "2026-12-04T09:38:38Z", "period": "2021-09", "rows": 52189}
+{"step": "co_daily_done", "at": "2026-12-04T09:38:40Z", "rows": 13574}
+{"step": "co_monthly_done", "at": "2026-12-04T09:38:41Z", "rows": 1368}
+{"step": "au_qld_done", "at": "2026-12-04T09:38:46Z", "period": "2021-10", "rows": 62141}
+{"step": "au_qld_done", "at": "2026-12-04T09:38:52Z", "period": "2021-11", "rows": 46056}
+{"step": "br_anp_fail", "at": "2026-12-04T09:38:55Z", "file": "ca-2005-01", "error": "Error", "detail": "new-line character seen in unquoted field - do you need to open the file in universal-newline mode?"}
+{"step": "au_qld_done", "at": "2026-12-04T09:38:58Z", "period": "2021-12", "rows": 57708}
+{"step": "au_qld_done", "at": "2026-12-04T09:39:05Z", "period": "2022-01", "rows": 48229}
+{"step": "br_anp_done", "at": "2026-12-04T09:39:08Z", "file": "ca-2005-02", "rows": 15151}
+{"step": "au_qld_done", "at": "2026-12-04T09:39:12Z", "period": "2022-02", "rows": 58989}
+{"step": "au_qld_done", "at": "2026-12-04T09:39:24Z", "period": "2022-03", "rows": 104980}
+{"step": "au_qld_done", "at": "2026-12-04T09:39:32Z", "period": "2022-04", "rows": 71950}
+{"step": "au_qld_done", "at": "2026-12-04T09:39:40Z", "period": "2022-05", "rows": 65074}
+{"step": "au_qld_done", "at": "2026-12-04T09:39:49Z", "period": "2022-06", "rows": 73452}
+{"step": "au_qld_done", "at": "2026-12-04T09:39:59Z", "period": "2022-07", "rows": 85946}
+{"step": "au_qld_done", "at": "2026-12-04T09:40:08Z", "period": "2022-08", "rows": 67620}
+{"step": "au_qld_done", "at": "2026-12-04T09:40:14Z", "period": "2022-09", "rows": 47652}
+{"step": "br_anp_files", "at": "2026-12-04T09:40:16Z", "files": 89}
+{"step": "au_qld_done", "at": "2026-12-04T09:40:22Z", "period": "2022-10", "rows": 60924}
+{"step": "au_qld_done", "at": "2026-12-04T09:40:30Z", "period": "2022-11", "rows": 66844}
+{"step": "au_qld_done", "at": "2026-12-04T09:40:37Z", "period": "2022-12", "rows": 46629}
+{"step": "au_qld_skip", "at": "2026-12-04T09:40:38Z", "period": "2023-01", "status": 404}
+{"step": "au_qld_skip", "at": "2026-12-04T09:40:39Z", "period": "2023-02", "status": 404}
+{"step": "au_qld_skip", "at": "2026-12-04T09:40:39Z", "period": "2023-03", "status": 404}
+{"step": "au_qld_done", "at": "2026-12-04T09:40:44Z", "period": "2023-04", "rows": 37664}
+{"step": "au_qld_done", "at": "2026-12-04T09:40:52Z", "period": "2023-05", "rows": 61284}
+{"step": "au_qld_done", "at": "2026-12-04T09:41:01Z", "period": "2023-06", "rows": 61906}
+{"step": "au_qld_done", "at": "2026-12-04T09:41:08Z", "period": "2023-07", "rows": 54125}
+{"step": "au_qld_done", "at": "2026-12-04T09:41:16Z", "period": "2023-08", "rows": 62172}
+{"step": "br_anp_fail", "at": "2026-12-04T09:41:22Z", "file": "ca-2005-01", "error": "RuntimeError", "detail": "unexpected ANP header: "}
+{"step": "au_qld_done", "at": "2026-12-04T09:41:23Z", "period": "2023-09", "rows": 54162}
+{"step": "br_anp_done", "at": "2026-12-04T09:41:31Z", "file": "ca-2006-01", "rows": 10798}
+{"step": "au_qld_done", "at": "2026-12-04T09:41:33Z", "period": "2023-10", "rows": 63484}
+{"step": "au_qld_done", "at": "2026-12-04T09:41:40Z", "period": "2023-11", "rows": 49140}
+{"step": "au_qld_done", "at": "2026-12-04T09:41:48Z", "period": "2023-12", "rows": 54138}
+{"step": "au_qld_done", "at": "2026-12-04T09:41:54Z", "period": "2024-01", "rows": 39831}
+{"step": "au_qld_done", "at": "2026-12-04T09:41:59Z", "period": "2024-02", "rows": 43739}
+{"step": "au_qld_done", "at": "2026-12-04T09:42:05Z", "period": "2024-03", "rows": 45603}
+{"step": "br_anp_files", "at": "2026-12-04T09:42:09Z", "files": 89}
+{"step": "au_qld_done", "at": "2026-12-04T09:42:10Z", "period": "2024-04", "rows": 31439}
+{"step": "au_qld_done", "at": "2026-12-04T09:42:17Z", "period": "2024-05", "rows": 67923}
+{"step": "au_qld_done", "at": "2026-12-04T09:42:24Z", "period": "2024-06", "rows": 57511}
+{"step": "au_qld_done", "at": "2026-12-04T09:42:31Z", "period": "2024-07", "rows": 55774}
+{"step": "au_qld_done", "at": "2026-12-04T09:42:38Z", "period": "2024-08", "rows": 67854}
+{"step": "au_qld_done", "at": "2026-12-04T09:42:48Z", "period": "2024-09", "rows": 59662}
+{"step": "au_qld_done", "at": "2026-12-04T09:42:56Z", "period": "2024-10", "rows": 55788}
+{"step": "au_qld_done", "at": "2026-12-04T09:43:03Z", "period": "2024-11", "rows": 48118}
+{"step": "au_qld_done", "at": "2026-12-04T09:43:07Z", "period": "2024-12", "rows": 30255}
+{"step": "au_qld_done", "at": "2026-12-04T09:43:14Z", "period": "2025-01", "rows": 54728}
+{"step": "au_qld_done", "at": "2026-12-04T09:43:18Z", "period": "2025-02", "rows": 22128}
+{"step": "au_qld_done", "at": "2026-12-04T09:43:23Z", "period": "2025-03", "rows": 29226}
+{"step": "au_qld_done", "at": "2026-12-04T09:43:27Z", "period": "2025-04", "rows": 29400}
+{"step": "au_qld_done", "at": "2026-12-04T09:43:31Z", "period": "2025-05", "rows": 27617}
+{"step": "au_qld_done", "at": "2026-12-04T09:43:37Z", "period": "2025-06", "rows": 44582}
+{"step": "au_qld_done", "at": "2026-12-04T09:43:45Z", "period": "2025-07", "rows": 54799}
+{"step": "au_qld_done", "at": "2026-12-04T09:43:52Z", "period": "2025-08", "rows": 47727}
+{"step": "br_anp_done", "at": "2026-12-04T09:43:57Z", "file": "ca-2005-01", "rows": 912582}
+{"step": "au_qld_done", "at": "2026-12-04T09:43:58Z", "period": "2025-09", "rows": 48089}
+{"step": "au_qld_done", "at": "2026-12-04T09:44:07Z", "period": "2025-10", "rows": 62089}
+{"step": "au_qld_done", "at": "2026-12-04T09:44:16Z", "period": "2025-11", "rows": 69264}
+{"step": "au_qld_done", "at": "2026-12-04T09:44:24Z", "period": "2025-12", "rows": 69514}
+{"step": "au_qld_done", "at": "2026-12-04T09:44:32Z", "period": "2026-01", "rows": 63532}
+{"step": "au_qld_done", "at": "2026-12-04T09:44:37Z", "period": "2026-02", "rows": 33762}
+{"step": "au_qld_done", "at": "2026-12-04T09:44:53Z", "period": "2026-03", "rows": 143374}
+{"step": "au_qld_done", "at": "2026-12-04T09:45:06Z", "period": "2026-04", "rows": 115571}
+{"step": "au_qld_done", "at": "2026-12-04T09:45:17Z", "period": "2026-05", "rows": 102422}
+{"step": "au_qld_done", "at": "2026-12-04T09:45:26Z", "period": "2026-06", "rows": 72275}
+{"step": "au_qld_done", "at": "2026-12-04T09:45:38Z", "period": "2026-07", "rows": 112550}
+{"step": "au_qld_done", "at": "2026-12-04T09:45:48Z", "period": "2026-08", "rows": 92244}
+{"step": "au_qld_done", "at": "2026-12-04T09:46:00Z", "period": "2026-09", "rows": 111896}
+{"step": "au_qld_done", "at": "2026-12-04T09:46:09Z", "period": "2026-10", "rows": 69809}
+{"step": "au_qld_done", "at": "2026-12-04T09:46:21Z", "period": "2026-11", "rows": 106599}
+{"step": "co_daily_done", "at": "2026-12-04T09:47:19Z", "rows": 13574}
+{"step": "br_anp_skip", "at": "2026-12-04T10:32:23Z", "file": "ca-2006-02"}
+{"step": "br_anp_done", "at": "2026-12-04T10:37:41Z", "file": "ca-2007-01", "rows": 116068}
+{"step": "br_anp_done", "at": "2026-12-04T10:38:59Z", "file": "ca-2007-02", "rows": 97030}
+{"step": "br_anp_skip", "at": "2026-12-04T11:26:43Z", "file": "ca-2008-01"}
+{"step": "mk_table", "at": "2026-12-04T11:37:06Z", "file": "electricity_to_2016", "rows": 48}
+{"step": "mk_table", "at": "2026-12-04T11:37:10Z", "file": "electricity", "rows": 114}
+{"step": "mk_table", "at": "2026-12-04T11:37:14Z", "file": "natural_gas", "rows": 29}
+{"step": "mk_done", "at": "2026-12-04T11:37:14Z", "rows": 191, "path": "D:\\555\\grocery-promos\\data\\MK\\electricity_prices.csv.gz"}
+{"step": "ph_year", "at": "2026-12-04T11:38:03Z", "year": "2012", "rows": 5316}
+{"step": "ph_year", "at": "2026-12-04T11:38:05Z", "year": "2013", "rows": 5316}
+{"step": "ph_year", "at": "2026-12-04T11:38:06Z", "year": "2014", "rows": 5316}
+{"step": "ph_year", "at": "2026-12-04T11:38:08Z", "year": "2015", "rows": 5316}
+{"step": "ph_year", "at": "2026-12-04T11:38:09Z", "year": "2016", "rows": 5316}
+{"step": "ph_year", "at": "2026-12-04T11:38:11Z", "year": "2017", "rows": 5316}
+{"step": "ph_year", "at": "2026-12-04T11:38:14Z", "year": "2018", "rows": 5316}
+{"step": "ph_year", "at": "2026-12-04T11:38:15Z", "year": "2019", "rows": 5316}
+{"step": "ph_year", "at": "2026-12-04T11:38:16Z", "year": "2020", "rows": 5316}
+{"step": "ph_year", "at": "2026-12-04T11:38:18Z", "year": "2021", "rows": 5316}
+{"step": "ph_done", "at": "2026-12-04T11:38:18Z", "rows": 53160, "path": "D:\\555\\grocery-promos\\data\\PH\\cereal_retail_prices.csv.gz"}
+{"step": "br_anp_done", "at": "2026-12-04T11:43:07Z", "file": "ca-2008-02", "rows": 18142}
+{"step": "ph_more_year", "at": "2026-12-04T11:46:43Z", "file": "retail_1990_cereals.csv.gz", "year": "1990", "rows": 2495}
+{"step": "ph_more_year", "at": "2026-12-04T11:46:45Z", "file": "retail_1990_cereals.csv.gz", "year": "1991", "rows": 3324}
+{"step": "ph_more_year", "at": "2026-12-04T11:46:46Z", "file": "retail_1990_cereals.csv.gz", "year": "1992", "rows": 3736}
+{"step": "ph_more_year", "at": "2026-12-04T11:46:47Z", "file": "retail_1990_cereals.csv.gz", "year": "1993", "rows": 3717}
+{"step": "ph_more_year", "at": "2026-12-04T11:46:49Z", "file": "retail_1990_cereals.csv.gz", "year": "1994", "rows": 4036}
+{"step": "ph_more_year", "at": "2026-12-04T11:46:50Z", "file": "retail_1990_cereals.csv.gz", "year": "1995", "rows": 4685}
+{"step": "ph_more_year", "at": "2026-12-04T11:46:51Z", "file": "retail_1990_cereals.csv.gz", "year": "1996", "rows": 5506}
+{"step": "ph_more_year", "at": "2026-12-04T11:46:53Z", "file": "retail_1990_cereals.csv.gz", "year": "1997", "rows": 5822}
+{"step": "ph_more_year", "at": "2026-12-04T11:46:54Z", "file": "retail_1990_cereals.csv.gz", "year": "1998", "rows": 5879}
+{"step": "ph_more_year", "at": "2026-12-04T11:46:55Z", "file": "retail_1990_cereals.csv.gz", "year": "1999", "rows": 5851}
+{"step": "ph_more_year", "at": "2026-12-04T11:46:57Z", "file": "retail_1990_cereals.csv.gz", "year": "2000", "rows": 5801}
+{"step": "ph_more_year", "at": "2026-12-04T11:46:58Z", "file": "retail_1990_cereals.csv.gz", "year": "2001", "rows": 5622}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:00Z", "file": "retail_1990_cereals.csv.gz", "year": "2002", "rows": 5569}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:01Z", "file": "retail_1990_cereals.csv.gz", "year": "2003", "rows": 5607}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:03Z", "file": "retail_1990_cereals.csv.gz", "year": "2004", "rows": 5577}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:04Z", "file": "retail_1990_cereals.csv.gz", "year": "2005", "rows": 5658}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:05Z", "file": "retail_1990_cereals.csv.gz", "year": "2006", "rows": 5724}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:07Z", "file": "retail_1990_cereals.csv.gz", "year": "2007", "rows": 5666}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:08Z", "file": "retail_1990_cereals.csv.gz", "year": "2008", "rows": 5646}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:10Z", "file": "retail_1990_cereals.csv.gz", "year": "2009", "rows": 5545}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:11Z", "file": "retail_1990_cereals.csv.gz", "year": "2010", "rows": 5605}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:12Z", "file": "retail_1990_cereals.csv.gz", "year": "2011", "rows": 5554}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:14Z", "file": "retail_1990_cereals.csv.gz", "year": "2012", "rows": 5519}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:15Z", "file": "retail_1990_cereals.csv.gz", "year": "2013", "rows": 5555}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:17Z", "file": "retail_1990_cereals.csv.gz", "year": "2014", "rows": 5397}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:18Z", "file": "retail_1990_cereals.csv.gz", "year": "2015", "rows": 5201}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:20Z", "file": "retail_1990_cereals.csv.gz", "year": "2016", "rows": 5298}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:21Z", "file": "retail_1990_cereals.csv.gz", "year": "2017", "rows": 5276}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:22Z", "file": "retail_1990_cereals.csv.gz", "year": "2018", "rows": 5156}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:24Z", "file": "retail_1990_cereals.csv.gz", "year": "2019", "rows": 5837}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:25Z", "file": "retail_1990_cereals.csv.gz", "year": "2020", "rows": 5713}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:27Z", "file": "retail_1990_cereals.csv.gz", "year": "2021", "rows": 455}
+{"step": "ph_more_done", "at": "2026-12-04T11:47:27Z", "file": "retail_1990_cereals.csv.gz", "rows": 162032}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:29Z", "file": "retail_1990_rootcrops.csv.gz", "year": "1990", "rows": 3114}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:30Z", "file": "retail_1990_rootcrops.csv.gz", "year": "1991", "rows": 3564}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:32Z", "file": "retail_1990_rootcrops.csv.gz", "year": "1992", "rows": 3523}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:33Z", "file": "retail_1990_rootcrops.csv.gz", "year": "1993", "rows": 3518}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:34Z", "file": "retail_1990_rootcrops.csv.gz", "year": "1994", "rows": 3356}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:36Z", "file": "retail_1990_rootcrops.csv.gz", "year": "1995", "rows": 3441}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:37Z", "file": "retail_1990_rootcrops.csv.gz", "year": "1996", "rows": 3749}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:38Z", "file": "retail_1990_rootcrops.csv.gz", "year": "1997", "rows": 4255}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:40Z", "file": "retail_1990_rootcrops.csv.gz", "year": "1998", "rows": 4201}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:41Z", "file": "retail_1990_rootcrops.csv.gz", "year": "1999", "rows": 4309}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:42Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2000", "rows": 4296}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:44Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2001", "rows": 4249}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:45Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2002", "rows": 4275}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:46Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2003", "rows": 4340}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:48Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2004", "rows": 4366}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:49Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2005", "rows": 4400}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:50Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2006", "rows": 4391}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:52Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2007", "rows": 4422}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:53Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2008", "rows": 4418}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:54Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2009", "rows": 4425}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:56Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2010", "rows": 4440}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:57Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2011", "rows": 4454}
+{"step": "ph_more_year", "at": "2026-12-04T11:47:58Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2012", "rows": 4464}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:00Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2013", "rows": 4462}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:01Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2014", "rows": 4544}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:02Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2015", "rows": 4542}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:04Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2016", "rows": 4540}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:05Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2017", "rows": 4491}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:06Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2018", "rows": 4422}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:08Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2019", "rows": 4494}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:09Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2020", "rows": 4519}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:10Z", "file": "retail_1990_rootcrops.csv.gz", "year": "2021", "rows": 373}
+{"step": "ph_more_done", "at": "2026-12-04T11:48:10Z", "file": "retail_1990_rootcrops.csv.gz", "rows": 130357}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:12Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "1990", "rows": 2927}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:14Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "1991", "rows": 4118}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:15Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "1992", "rows": 4131}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:17Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "1993", "rows": 3949}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:18Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "1994", "rows": 3785}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:19Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "1995", "rows": 3128}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:21Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "1996", "rows": 3227}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:22Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "1997", "rows": 4161}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:24Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "1998", "rows": 4189}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:25Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "1999", "rows": 4318}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:26Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2000", "rows": 4340}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:28Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2001", "rows": 4336}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:29Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2002", "rows": 4354}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:31Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2003", "rows": 4430}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:32Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2004", "rows": 4479}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:33Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2005", "rows": 4499}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:35Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2006", "rows": 4496}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:36Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2007", "rows": 4580}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:37Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2008", "rows": 4536}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:39Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2009", "rows": 4544}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:40Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2010", "rows": 4533}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:42Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2011", "rows": 4512}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:43Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2012", "rows": 4489}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:44Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2013", "rows": 4531}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:46Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2014", "rows": 4683}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:47Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2015", "rows": 4679}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:49Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2016", "rows": 4691}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:50Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2017", "rows": 4651}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:52Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2018", "rows": 4545}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:53Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2019", "rows": 4928}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:54Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2020", "rows": 4942}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:56Z", "file": "retail_1990_beans_and_legumes.csv.gz", "year": "2021", "rows": 405}
+{"step": "ph_more_done", "at": "2026-12-04T11:48:56Z", "file": "retail_1990_beans_and_legumes.csv.gz", "rows": 134116}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:58Z", "file": "retail_1990_condiments.csv.gz", "year": "1990", "rows": 3043}
+{"step": "ph_more_year", "at": "2026-12-04T11:48:59Z", "file": "retail_1990_condiments.csv.gz", "year": "1991", "rows": 3408}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:00Z", "file": "retail_1990_condiments.csv.gz", "year": "1992", "rows": 3322}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:02Z", "file": "retail_1990_condiments.csv.gz", "year": "1993", "rows": 3150}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:03Z", "file": "retail_1990_condiments.csv.gz", "year": "1994", "rows": 3353}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:04Z", "file": "retail_1990_condiments.csv.gz", "year": "1995", "rows": 3324}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:06Z", "file": "retail_1990_condiments.csv.gz", "year": "1996", "rows": 3594}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:07Z", "file": "retail_1990_condiments.csv.gz", "year": "1997", "rows": 3962}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:08Z", "file": "retail_1990_condiments.csv.gz", "year": "1998", "rows": 3984}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:10Z", "file": "retail_1990_condiments.csv.gz", "year": "1999", "rows": 4025}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:11Z", "file": "retail_1990_condiments.csv.gz", "year": "2000", "rows": 3964}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:12Z", "file": "retail_1990_condiments.csv.gz", "year": "2001", "rows": 3973}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:14Z", "file": "retail_1990_condiments.csv.gz", "year": "2002", "rows": 3927}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:15Z", "file": "retail_1990_condiments.csv.gz", "year": "2003", "rows": 4010}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:17Z", "file": "retail_1990_condiments.csv.gz", "year": "2004", "rows": 4018}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:18Z", "file": "retail_1990_condiments.csv.gz", "year": "2005", "rows": 4031}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:19Z", "file": "retail_1990_condiments.csv.gz", "year": "2006", "rows": 3984}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:21Z", "file": "retail_1990_condiments.csv.gz", "year": "2007", "rows": 3911}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:22Z", "file": "retail_1990_condiments.csv.gz", "year": "2008", "rows": 3938}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:23Z", "file": "retail_1990_condiments.csv.gz", "year": "2009", "rows": 3952}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:25Z", "file": "retail_1990_condiments.csv.gz", "year": "2010", "rows": 3899}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:26Z", "file": "retail_1990_condiments.csv.gz", "year": "2011", "rows": 3840}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:27Z", "file": "retail_1990_condiments.csv.gz", "year": "2012", "rows": 3812}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:29Z", "file": "retail_1990_condiments.csv.gz", "year": "2013", "rows": 3792}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:30Z", "file": "retail_1990_condiments.csv.gz", "year": "2014", "rows": 3862}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:31Z", "file": "retail_1990_condiments.csv.gz", "year": "2015", "rows": 3789}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:33Z", "file": "retail_1990_condiments.csv.gz", "year": "2016", "rows": 3757}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:34Z", "file": "retail_1990_condiments.csv.gz", "year": "2017", "rows": 3654}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:35Z", "file": "retail_1990_condiments.csv.gz", "year": "2018", "rows": 3573}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:37Z", "file": "retail_1990_condiments.csv.gz", "year": "2019", "rows": 3646}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:38Z", "file": "retail_1990_condiments.csv.gz", "year": "2020", "rows": 3595}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:39Z", "file": "retail_1990_condiments.csv.gz", "year": "2021", "rows": 295}
+{"step": "ph_more_done", "at": "2026-12-04T11:49:39Z", "file": "retail_1990_condiments.csv.gz", "rows": 116387}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:41Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "1990", "rows": 4903}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:43Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "1991", "rows": 5559}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:44Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "1992", "rows": 4695}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:45Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "1993", "rows": 5541}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:47Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "1994", "rows": 5772}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:48Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "1995", "rows": 5705}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:50Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "1996", "rows": 6007}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:51Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "1997", "rows": 6609}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:53Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "1998", "rows": 6576}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:54Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "1999", "rows": 6641}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:55Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2000", "rows": 6643}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:57Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2001", "rows": 6619}
+{"step": "ph_more_year", "at": "2026-12-04T11:49:58Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2002", "rows": 6672}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:00Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2003", "rows": 6808}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:01Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2004", "rows": 6860}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:02Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2005", "rows": 6881}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:04Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2006", "rows": 6894}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:05Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2007", "rows": 6982}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:07Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2008", "rows": 6972}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:08Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2009", "rows": 6981}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:10Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2010", "rows": 6968}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:11Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2011", "rows": 6889}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:13Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2012", "rows": 6892}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:14Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2013", "rows": 6903}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:15Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2014", "rows": 6981}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:17Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2015", "rows": 6966}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:18Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2016", "rows": 6950}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:20Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2017", "rows": 6873}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:21Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2018", "rows": 6775}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:23Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2019", "rows": 6872}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:24Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2020", "rows": 6906}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:25Z", "file": "retail_1990_fruit_vegetables.csv.gz", "year": "2021", "rows": 573}
+{"step": "ph_more_done", "at": "2026-12-04T11:50:25Z", "file": "retail_1990_fruit_vegetables.csv.gz", "rows": 202868}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:27Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "1990", "rows": 3136}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:29Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "1991", "rows": 3659}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:30Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "1992", "rows": 3637}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:31Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "1993", "rows": 3663}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:33Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "1994", "rows": 3703}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:34Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "1995", "rows": 3693}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:36Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "1996", "rows": 3909}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:37Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "1997", "rows": 4307}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:38Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "1998", "rows": 4260}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:40Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "1999", "rows": 4314}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:41Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2000", "rows": 4341}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:42Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2001", "rows": 4306}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:44Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2002", "rows": 4316}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:45Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2003", "rows": 4434}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:46Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2004", "rows": 4487}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:48Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2005", "rows": 4485}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:49Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2006", "rows": 4505}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:50Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2007", "rows": 4568}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:52Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2008", "rows": 4541}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:53Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2009", "rows": 4536}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:54Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2010", "rows": 4525}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:56Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2011", "rows": 4504}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:57Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2012", "rows": 4507}
+{"step": "ph_more_year", "at": "2026-12-04T11:50:59Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2013", "rows": 4507}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:00Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2014", "rows": 4583}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:01Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2015", "rows": 4604}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:02Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2016", "rows": 4612}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:04Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2017", "rows": 4560}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:05Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2018", "rows": 4490}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:06Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2019", "rows": 4549}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:08Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2020", "rows": 4536}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:09Z", "file": "retail_1990_leafy_vegetables.csv.gz", "year": "2021", "rows": 375}
+{"step": "ph_more_done", "at": "2026-12-04T11:51:09Z", "file": "retail_1990_leafy_vegetables.csv.gz", "rows": 133152}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:11Z", "file": "retail_1990_fruits.csv.gz", "year": "1990", "rows": 5396}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:13Z", "file": "retail_1990_fruits.csv.gz", "year": "1991", "rows": 6513}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:14Z", "file": "retail_1990_fruits.csv.gz", "year": "1992", "rows": 6484}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:16Z", "file": "retail_1990_fruits.csv.gz", "year": "1993", "rows": 6244}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:17Z", "file": "retail_1990_fruits.csv.gz", "year": "1994", "rows": 6516}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:19Z", "file": "retail_1990_fruits.csv.gz", "year": "1995", "rows": 6547}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:20Z", "file": "retail_1990_fruits.csv.gz", "year": "1996", "rows": 6892}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:22Z", "file": "retail_1990_fruits.csv.gz", "year": "1997", "rows": 7667}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:23Z", "file": "retail_1990_fruits.csv.gz", "year": "1998", "rows": 7633}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:25Z", "file": "retail_1990_fruits.csv.gz", "year": "1999", "rows": 7736}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:26Z", "file": "retail_1990_fruits.csv.gz", "year": "2000", "rows": 7928}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:28Z", "file": "retail_1990_fruits.csv.gz", "year": "2001", "rows": 7875}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:29Z", "file": "retail_1990_fruits.csv.gz", "year": "2002", "rows": 7900}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:31Z", "file": "retail_1990_fruits.csv.gz", "year": "2003", "rows": 7934}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:33Z", "file": "retail_1990_fruits.csv.gz", "year": "2004", "rows": 8029}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:34Z", "file": "retail_1990_fruits.csv.gz", "year": "2005", "rows": 8038}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:35Z", "file": "retail_1990_fruits.csv.gz", "year": "2006", "rows": 8063}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:37Z", "file": "retail_1990_fruits.csv.gz", "year": "2007", "rows": 8215}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:39Z", "file": "retail_1990_fruits.csv.gz", "year": "2008", "rows": 8152}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:40Z", "file": "retail_1990_fruits.csv.gz", "year": "2009", "rows": 8183}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:42Z", "file": "retail_1990_fruits.csv.gz", "year": "2010", "rows": 8071}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:43Z", "file": "retail_1990_fruits.csv.gz", "year": "2011", "rows": 8054}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:45Z", "file": "retail_1990_fruits.csv.gz", "year": "2012", "rows": 8024}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:47Z", "file": "retail_1990_fruits.csv.gz", "year": "2013", "rows": 8036}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:48Z", "file": "retail_1990_fruits.csv.gz", "year": "2014", "rows": 7970}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:50Z", "file": "retail_1990_fruits.csv.gz", "year": "2015", "rows": 7957}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:51Z", "file": "retail_1990_fruits.csv.gz", "year": "2016", "rows": 7945}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:53Z", "file": "retail_1990_fruits.csv.gz", "year": "2017", "rows": 7807}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:54Z", "file": "retail_1990_fruits.csv.gz", "year": "2018", "rows": 7629}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:56Z", "file": "retail_1990_fruits.csv.gz", "year": "2019", "rows": 8275}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:57Z", "file": "retail_1990_fruits.csv.gz", "year": "2020", "rows": 8188}
+{"step": "ph_more_year", "at": "2026-12-04T11:51:59Z", "file": "retail_1990_fruits.csv.gz", "year": "2021", "rows": 679}
+{"step": "ph_more_done", "at": "2026-12-04T11:51:59Z", "file": "retail_1990_fruits.csv.gz", "rows": 236580}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:01Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "1990", "rows": 733}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:02Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "1991", "rows": 936}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:04Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "1992", "rows": 938}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:05Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "1993", "rows": 896}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:06Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "1994", "rows": 943}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:07Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "1995", "rows": 916}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:08Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "1996", "rows": 969}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:09Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "1997", "rows": 1057}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:10Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "1998", "rows": 1034}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:11Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "1999", "rows": 1044}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:12Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2000", "rows": 1049}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:13Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2001", "rows": 1043}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:14Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2002", "rows": 1050}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:15Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2003", "rows": 1091}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:17Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2004", "rows": 1092}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:18Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2005", "rows": 1094}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:19Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2006", "rows": 1103}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:20Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2007", "rows": 1115}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:21Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2008", "rows": 1127}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:22Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2009", "rows": 1128}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:23Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2010", "rows": 1126}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:24Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2011", "rows": 1116}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:26Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2012", "rows": 1116}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:27Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2013", "rows": 1115}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:28Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2014", "rows": 1152}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:29Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2015", "rows": 1151}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:30Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2016", "rows": 1148}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:31Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2017", "rows": 1128}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:32Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2018", "rows": 1109}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:33Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2019", "rows": 1132}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:34Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2020", "rows": 1139}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:35Z", "file": "retail_1990_commercial_crops.csv.gz", "year": "2021", "rows": 95}
+{"step": "ph_more_done", "at": "2026-12-04T11:52:36Z", "file": "retail_1990_commercial_crops.csv.gz", "rows": 32885}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:38Z", "file": "retail_1990_meat.csv.gz", "year": "1990", "rows": 3295}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:39Z", "file": "retail_1990_meat.csv.gz", "year": "1991", "rows": 4523}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:40Z", "file": "retail_1990_meat.csv.gz", "year": "1992", "rows": 4468}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:42Z", "file": "retail_1990_meat.csv.gz", "year": "1993", "rows": 4520}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:43Z", "file": "retail_1990_meat.csv.gz", "year": "1994", "rows": 4630}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:45Z", "file": "retail_1990_meat.csv.gz", "year": "1995", "rows": 4490}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:46Z", "file": "retail_1990_meat.csv.gz", "year": "1996", "rows": 4727}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:48Z", "file": "retail_1990_meat.csv.gz", "year": "1997", "rows": 5146}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:49Z", "file": "retail_1990_meat.csv.gz", "year": "1998", "rows": 5139}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:50Z", "file": "retail_1990_meat.csv.gz", "year": "1999", "rows": 5214}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:52Z", "file": "retail_1990_meat.csv.gz", "year": "2000", "rows": 5204}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:53Z", "file": "retail_1990_meat.csv.gz", "year": "2001", "rows": 5195}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:54Z", "file": "retail_1990_meat.csv.gz", "year": "2002", "rows": 5240}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:56Z", "file": "retail_1990_meat.csv.gz", "year": "2003", "rows": 5346}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:57Z", "file": "retail_1990_meat.csv.gz", "year": "2004", "rows": 5378}
+{"step": "ph_more_year", "at": "2026-12-04T11:52:59Z", "file": "retail_1990_meat.csv.gz", "year": "2005", "rows": 5372}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:00Z", "file": "retail_1990_meat.csv.gz", "year": "2006", "rows": 5376}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:01Z", "file": "retail_1990_meat.csv.gz", "year": "2007", "rows": 5445}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:03Z", "file": "retail_1990_meat.csv.gz", "year": "2008", "rows": 5453}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:04Z", "file": "retail_1990_meat.csv.gz", "year": "2009", "rows": 5469}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:05Z", "file": "retail_1990_meat.csv.gz", "year": "2010", "rows": 5488}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:07Z", "file": "retail_1990_meat.csv.gz", "year": "2011", "rows": 5543}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:08Z", "file": "retail_1990_meat.csv.gz", "year": "2012", "rows": 5568}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:09Z", "file": "retail_1990_meat.csv.gz", "year": "2013", "rows": 5559}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:11Z", "file": "retail_1990_meat.csv.gz", "year": "2014", "rows": 5589}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:12Z", "file": "retail_1990_meat.csv.gz", "year": "2015", "rows": 5589}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:13Z", "file": "retail_1990_meat.csv.gz", "year": "2016", "rows": 5563}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:15Z", "file": "retail_1990_meat.csv.gz", "year": "2017", "rows": 5525}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:16Z", "file": "retail_1990_meat.csv.gz", "year": "2018", "rows": 5483}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:17Z", "file": "retail_1990_meat.csv.gz", "year": "2019", "rows": 5623}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:19Z", "file": "retail_1990_meat.csv.gz", "year": "2020", "rows": 5634}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:20Z", "file": "retail_1990_meat.csv.gz", "year": "2021", "rows": 467}
+{"step": "ph_more_done", "at": "2026-12-04T11:53:20Z", "file": "retail_1990_meat.csv.gz", "rows": 161261}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:22Z", "file": "retail_1990_poultry.csv.gz", "year": "1990", "rows": 2260}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:24Z", "file": "retail_1990_poultry.csv.gz", "year": "1991", "rows": 2622}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:25Z", "file": "retail_1990_poultry.csv.gz", "year": "1992", "rows": 1297}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:26Z", "file": "retail_1990_poultry.csv.gz", "year": "1993", "rows": 2538}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:28Z", "file": "retail_1990_poultry.csv.gz", "year": "1994", "rows": 2657}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:29Z", "file": "retail_1990_poultry.csv.gz", "year": "1995", "rows": 2498}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:30Z", "file": "retail_1990_poultry.csv.gz", "year": "1996", "rows": 2459}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:31Z", "file": "retail_1990_poultry.csv.gz", "year": "1997", "rows": 2698}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:33Z", "file": "retail_1990_poultry.csv.gz", "year": "1998", "rows": 2630}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:34Z", "file": "retail_1990_poultry.csv.gz", "year": "1999", "rows": 2691}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:35Z", "file": "retail_1990_poultry.csv.gz", "year": "2000", "rows": 2673}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:37Z", "file": "retail_1990_poultry.csv.gz", "year": "2001", "rows": 2675}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:38Z", "file": "retail_1990_poultry.csv.gz", "year": "2002", "rows": 2671}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:39Z", "file": "retail_1990_poultry.csv.gz", "year": "2003", "rows": 2724}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:41Z", "file": "retail_1990_poultry.csv.gz", "year": "2004", "rows": 2721}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:42Z", "file": "retail_1990_poultry.csv.gz", "year": "2005", "rows": 2758}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:43Z", "file": "retail_1990_poultry.csv.gz", "year": "2006", "rows": 2723}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:45Z", "file": "retail_1990_poultry.csv.gz", "year": "2007", "rows": 2765}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:46Z", "file": "retail_1990_poultry.csv.gz", "year": "2008", "rows": 2762}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:47Z", "file": "retail_1990_poultry.csv.gz", "year": "2009", "rows": 2743}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:49Z", "file": "retail_1990_poultry.csv.gz", "year": "2010", "rows": 2723}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:50Z", "file": "retail_1990_poultry.csv.gz", "year": "2011", "rows": 2729}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:51Z", "file": "retail_1990_poultry.csv.gz", "year": "2012", "rows": 2702}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:53Z", "file": "retail_1990_poultry.csv.gz", "year": "2013", "rows": 2685}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:54Z", "file": "retail_1990_poultry.csv.gz", "year": "2014", "rows": 2691}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:55Z", "file": "retail_1990_poultry.csv.gz", "year": "2015", "rows": 2665}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:57Z", "file": "retail_1990_poultry.csv.gz", "year": "2016", "rows": 2647}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:58Z", "file": "retail_1990_poultry.csv.gz", "year": "2017", "rows": 2619}
+{"step": "ph_more_year", "at": "2026-12-04T11:53:59Z", "file": "retail_1990_poultry.csv.gz", "year": "2018", "rows": 2612}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:01Z", "file": "retail_1990_poultry.csv.gz", "year": "2019", "rows": 2894}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:02Z", "file": "retail_1990_poultry.csv.gz", "year": "2020", "rows": 2904}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:03Z", "file": "retail_1990_poultry.csv.gz", "year": "2021", "rows": 242}
+{"step": "ph_more_done", "at": "2026-12-04T11:54:03Z", "file": "retail_1990_poultry.csv.gz", "rows": 81678}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:06Z", "file": "retail_1990_fish.csv.gz", "year": "1990", "rows": 8298}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:07Z", "file": "retail_1990_fish.csv.gz", "year": "1991", "rows": 9650}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:09Z", "file": "retail_1990_fish.csv.gz", "year": "1992", "rows": 9596}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:11Z", "file": "retail_1990_fish.csv.gz", "year": "1993", "rows": 9594}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:12Z", "file": "retail_1990_fish.csv.gz", "year": "1994", "rows": 9767}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:14Z", "file": "retail_1990_fish.csv.gz", "year": "1995", "rows": 9730}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:16Z", "file": "retail_1990_fish.csv.gz", "year": "1996", "rows": 9976}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:17Z", "file": "retail_1990_fish.csv.gz", "year": "1997", "rows": 10667}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:19Z", "file": "retail_1990_fish.csv.gz", "year": "1998", "rows": 10667}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:21Z", "file": "retail_1990_fish.csv.gz", "year": "1999", "rows": 10837}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:22Z", "file": "retail_1990_fish.csv.gz", "year": "2000", "rows": 10803}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:24Z", "file": "retail_1990_fish.csv.gz", "year": "2001", "rows": 10608}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:25Z", "file": "retail_1990_fish.csv.gz", "year": "2002", "rows": 10814}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:27Z", "file": "retail_1990_fish.csv.gz", "year": "2003", "rows": 10992}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:29Z", "file": "retail_1990_fish.csv.gz", "year": "2004", "rows": 11175}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:31Z", "file": "retail_1990_fish.csv.gz", "year": "2005", "rows": 11266}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:32Z", "file": "retail_1990_fish.csv.gz", "year": "2006", "rows": 11353}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:34Z", "file": "retail_1990_fish.csv.gz", "year": "2007", "rows": 11427}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:36Z", "file": "retail_1990_fish.csv.gz", "year": "2008", "rows": 11272}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:37Z", "file": "retail_1990_fish.csv.gz", "year": "2009", "rows": 11350}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:39Z", "file": "retail_1990_fish.csv.gz", "year": "2010", "rows": 11298}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:41Z", "file": "retail_1990_fish.csv.gz", "year": "2011", "rows": 11157}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:42Z", "file": "retail_1990_fish.csv.gz", "year": "2012", "rows": 11162}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:44Z", "file": "retail_1990_fish.csv.gz", "year": "2013", "rows": 11116}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:45Z", "file": "retail_1990_fish.csv.gz", "year": "2014", "rows": 11210}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:47Z", "file": "retail_1990_fish.csv.gz", "year": "2015", "rows": 11097}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:49Z", "file": "retail_1990_fish.csv.gz", "year": "2016", "rows": 11108}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:50Z", "file": "retail_1990_fish.csv.gz", "year": "2017", "rows": 10691}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:52Z", "file": "retail_1990_fish.csv.gz", "year": "2018", "rows": 10421}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:54Z", "file": "retail_1990_fish.csv.gz", "year": "2019", "rows": 11470}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:55Z", "file": "retail_1990_fish.csv.gz", "year": "2020", "rows": 11155}
+{"step": "ph_more_year", "at": "2026-12-04T11:54:57Z", "file": "retail_1990_fish.csv.gz", "year": "2021", "rows": 915}
+{"step": "ph_more_done", "at": "2026-12-04T11:54:57Z", "file": "retail_1990_fish.csv.gz", "rows": 332642}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:00Z", "file": "retail_2018_cereals.csv.gz", "year": "2018", "rows": 6492}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:01Z", "file": "retail_2018_cereals.csv.gz", "year": "2019", "rows": 6492}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:03Z", "file": "retail_2018_cereals.csv.gz", "year": "2020", "rows": 6492}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:04Z", "file": "retail_2018_cereals.csv.gz", "year": "2021", "rows": 6492}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:06Z", "file": "retail_2018_cereals.csv.gz", "year": "2022", "rows": 6492}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:07Z", "file": "retail_2018_cereals.csv.gz", "year": "2023", "rows": 6492}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:09Z", "file": "retail_2018_cereals.csv.gz", "year": "2024", "rows": 6492}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:10Z", "file": "retail_2018_cereals.csv.gz", "year": "2025", "rows": 6492}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:12Z", "file": "retail_2018_cereals.csv.gz", "year": "2026", "rows": 5951}
+{"step": "ph_more_done", "at": "2026-12-04T11:55:12Z", "file": "retail_2018_cereals.csv.gz", "rows": 57887}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:14Z", "file": "retail_2018_rootcrops.csv.gz", "year": "2018", "rows": 7932}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:16Z", "file": "retail_2018_rootcrops.csv.gz", "year": "2019", "rows": 7932}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:18Z", "file": "retail_2018_rootcrops.csv.gz", "year": "2020", "rows": 7932}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:19Z", "file": "retail_2018_rootcrops.csv.gz", "year": "2021", "rows": 7932}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:21Z", "file": "retail_2018_rootcrops.csv.gz", "year": "2022", "rows": 7941}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:23Z", "file": "retail_2018_rootcrops.csv.gz", "year": "2023", "rows": 8040}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:25Z", "file": "retail_2018_rootcrops.csv.gz", "year": "2024", "rows": 8040}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:26Z", "file": "retail_2018_rootcrops.csv.gz", "year": "2025", "rows": 8040}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:28Z", "file": "retail_2018_rootcrops.csv.gz", "year": "2026", "rows": 7370}
+{"step": "ph_more_done", "at": "2026-12-04T11:55:28Z", "file": "retail_2018_rootcrops.csv.gz", "rows": 71159}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:30Z", "file": "retail_2018_beans_and_legumes.csv.gz", "year": "2018", "rows": 3792}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:32Z", "file": "retail_2018_beans_and_legumes.csv.gz", "year": "2019", "rows": 3792}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:33Z", "file": "retail_2018_beans_and_legumes.csv.gz", "year": "2020", "rows": 3792}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:34Z", "file": "retail_2018_beans_and_legumes.csv.gz", "year": "2021", "rows": 3792}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:35Z", "file": "retail_2018_beans_and_legumes.csv.gz", "year": "2022", "rows": 3816}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:37Z", "file": "retail_2018_beans_and_legumes.csv.gz", "year": "2023", "rows": 4080}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:38Z", "file": "retail_2018_beans_and_legumes.csv.gz", "year": "2024", "rows": 4080}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:40Z", "file": "retail_2018_beans_and_legumes.csv.gz", "year": "2025", "rows": 4080}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:41Z", "file": "retail_2018_beans_and_legumes.csv.gz", "year": "2026", "rows": 3740}
+{"step": "ph_more_done", "at": "2026-12-04T11:55:41Z", "file": "retail_2018_beans_and_legumes.csv.gz", "rows": 34964}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:43Z", "file": "retail_2018_condiments.csv.gz", "year": "2018", "rows": 4308}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:44Z", "file": "retail_2018_condiments.csv.gz", "year": "2019", "rows": 4308}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:46Z", "file": "retail_2018_condiments.csv.gz", "year": "2020", "rows": 4308}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:47Z", "file": "retail_2018_condiments.csv.gz", "year": "2021", "rows": 4308}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:49Z", "file": "retail_2018_condiments.csv.gz", "year": "2022", "rows": 4354}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:50Z", "file": "retail_2018_condiments.csv.gz", "year": "2023", "rows": 4860}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:51Z", "file": "retail_2018_condiments.csv.gz", "year": "2024", "rows": 4860}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:53Z", "file": "retail_2018_condiments.csv.gz", "year": "2025", "rows": 4860}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:54Z", "file": "retail_2018_condiments.csv.gz", "year": "2026", "rows": 4455}
+{"step": "ph_more_done", "at": "2026-12-04T11:55:54Z", "file": "retail_2018_condiments.csv.gz", "rows": 40621}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:57Z", "file": "retail_2018_fruit_vegetables.csv.gz", "year": "2018", "rows": 8940}
+{"step": "ph_more_year", "at": "2026-12-04T11:55:58Z", "file": "retail_2018_fruit_vegetables.csv.gz", "year": "2019", "rows": 8940}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:00Z", "file": "retail_2018_fruit_vegetables.csv.gz", "year": "2020", "rows": 8940}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:01Z", "file": "retail_2018_fruit_vegetables.csv.gz", "year": "2021", "rows": 8940}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:03Z", "file": "retail_2018_fruit_vegetables.csv.gz", "year": "2022", "rows": 8947}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:04Z", "file": "retail_2018_fruit_vegetables.csv.gz", "year": "2023", "rows": 9036}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:06Z", "file": "retail_2018_fruit_vegetables.csv.gz", "year": "2024", "rows": 9036}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:07Z", "file": "retail_2018_fruit_vegetables.csv.gz", "year": "2025", "rows": 9036}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:08Z", "file": "retail_2018_fruit_vegetables.csv.gz", "year": "2026", "rows": 8283}
+{"step": "ph_more_done", "at": "2026-12-04T11:56:09Z", "file": "retail_2018_fruit_vegetables.csv.gz", "rows": 80098}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:11Z", "file": "retail_2018_leafy_vegetables.csv.gz", "year": "2018", "rows": 3624}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:12Z", "file": "retail_2018_leafy_vegetables.csv.gz", "year": "2019", "rows": 3624}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:13Z", "file": "retail_2018_leafy_vegetables.csv.gz", "year": "2020", "rows": 3624}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:15Z", "file": "retail_2018_leafy_vegetables.csv.gz", "year": "2021", "rows": 3624}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:16Z", "file": "retail_2018_leafy_vegetables.csv.gz", "year": "2022", "rows": 3652}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:18Z", "file": "retail_2018_leafy_vegetables.csv.gz", "year": "2023", "rows": 3960}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:19Z", "file": "retail_2018_leafy_vegetables.csv.gz", "year": "2024", "rows": 3960}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:20Z", "file": "retail_2018_leafy_vegetables.csv.gz", "year": "2025", "rows": 3960}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:22Z", "file": "retail_2018_leafy_vegetables.csv.gz", "year": "2026", "rows": 3630}
+{"step": "ph_more_done", "at": "2026-12-04T11:56:22Z", "file": "retail_2018_leafy_vegetables.csv.gz", "rows": 33658}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:24Z", "file": "retail_2018_fruits.csv.gz", "year": "2018", "rows": 11484}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:26Z", "file": "retail_2018_fruits.csv.gz", "year": "2019", "rows": 11484}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:28Z", "file": "retail_2018_fruits.csv.gz", "year": "2020", "rows": 11484}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:30Z", "file": "retail_2018_fruits.csv.gz", "year": "2021", "rows": 11484}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:32Z", "file": "retail_2018_fruits.csv.gz", "year": "2022", "rows": 11504}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:33Z", "file": "retail_2018_fruits.csv.gz", "year": "2023", "rows": 11724}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:35Z", "file": "retail_2018_fruits.csv.gz", "year": "2024", "rows": 11724}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:37Z", "file": "retail_2018_fruits.csv.gz", "year": "2025", "rows": 11724}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:39Z", "file": "retail_2018_fruits.csv.gz", "year": "2026", "rows": 10747}
+{"step": "ph_more_done", "at": "2026-12-04T11:56:39Z", "file": "retail_2018_fruits.csv.gz", "rows": 103359}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:41Z", "file": "retail_2018_commercial_crops.csv.gz", "year": "2018", "rows": 2472}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:42Z", "file": "retail_2018_commercial_crops.csv.gz", "year": "2019", "rows": 2472}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:43Z", "file": "retail_2018_commercial_crops.csv.gz", "year": "2020", "rows": 2472}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:44Z", "file": "retail_2018_commercial_crops.csv.gz", "year": "2021", "rows": 2472}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:45Z", "file": "retail_2018_commercial_crops.csv.gz", "year": "2022", "rows": 2472}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:47Z", "file": "retail_2018_commercial_crops.csv.gz", "year": "2023", "rows": 2472}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:48Z", "file": "retail_2018_commercial_crops.csv.gz", "year": "2024", "rows": 2472}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:49Z", "file": "retail_2018_commercial_crops.csv.gz", "year": "2025", "rows": 2472}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:50Z", "file": "retail_2018_commercial_crops.csv.gz", "year": "2026", "rows": 2266}
+{"step": "ph_more_done", "at": "2026-12-04T11:56:50Z", "file": "retail_2018_commercial_crops.csv.gz", "rows": 22042}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:53Z", "file": "retail_2018_livestock.csv.gz", "year": "2018", "rows": 8712}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:54Z", "file": "retail_2018_livestock.csv.gz", "year": "2019", "rows": 8712}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:55Z", "file": "retail_2018_livestock.csv.gz", "year": "2020", "rows": 8712}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:57Z", "file": "retail_2018_livestock.csv.gz", "year": "2021", "rows": 8712}
+{"step": "ph_more_year", "at": "2026-12-04T11:56:59Z", "file": "retail_2018_livestock.csv.gz", "year": "2022", "rows": 8715}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:00Z", "file": "retail_2018_livestock.csv.gz", "year": "2023", "rows": 8748}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:02Z", "file": "retail_2018_livestock.csv.gz", "year": "2024", "rows": 8748}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:03Z", "file": "retail_2018_livestock.csv.gz", "year": "2025", "rows": 8748}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:05Z", "file": "retail_2018_livestock.csv.gz", "year": "2026", "rows": 8019}
+{"step": "ph_more_done", "at": "2026-12-04T11:57:05Z", "file": "retail_2018_livestock.csv.gz", "rows": 77826}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:07Z", "file": "retail_2018_poultry.csv.gz", "year": "2018", "rows": 5208}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:08Z", "file": "retail_2018_poultry.csv.gz", "year": "2019", "rows": 5208}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:10Z", "file": "retail_2018_poultry.csv.gz", "year": "2020", "rows": 5208}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:11Z", "file": "retail_2018_poultry.csv.gz", "year": "2021", "rows": 5208}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:13Z", "file": "retail_2018_poultry.csv.gz", "year": "2022", "rows": 5215}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:14Z", "file": "retail_2018_poultry.csv.gz", "year": "2023", "rows": 5292}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:16Z", "file": "retail_2018_poultry.csv.gz", "year": "2024", "rows": 5292}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:17Z", "file": "retail_2018_poultry.csv.gz", "year": "2025", "rows": 5292}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:19Z", "file": "retail_2018_poultry.csv.gz", "year": "2026", "rows": 4851}
+{"step": "ph_more_done", "at": "2026-12-04T11:57:19Z", "file": "retail_2018_poultry.csv.gz", "rows": 46774}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:22Z", "file": "retail_2018_fish.csv.gz", "year": "2018", "rows": 18708}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:24Z", "file": "retail_2018_fish.csv.gz", "year": "2019", "rows": 18708}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:26Z", "file": "retail_2018_fish.csv.gz", "year": "2020", "rows": 18708}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:28Z", "file": "retail_2018_fish.csv.gz", "year": "2021", "rows": 18708}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:31Z", "file": "retail_2018_fish.csv.gz", "year": "2022", "rows": 18708}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:33Z", "file": "retail_2018_fish.csv.gz", "year": "2023", "rows": 18708}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:35Z", "file": "retail_2018_fish.csv.gz", "year": "2024", "rows": 18708}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:37Z", "file": "retail_2018_fish.csv.gz", "year": "2025", "rows": 18708}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:39Z", "file": "retail_2018_fish.csv.gz", "year": "2026", "rows": 17149}
+{"step": "ph_more_done", "at": "2026-12-04T11:57:39Z", "file": "retail_2018_fish.csv.gz", "rows": 166813}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:42Z", "file": "wholesale_1990_cereals.csv.gz", "year": "1990", "rows": 1994}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:43Z", "file": "wholesale_1990_cereals.csv.gz", "year": "1991", "rows": 2664}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:45Z", "file": "wholesale_1990_cereals.csv.gz", "year": "1992", "rows": 3008}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:46Z", "file": "wholesale_1990_cereals.csv.gz", "year": "1993", "rows": 2920}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:48Z", "file": "wholesale_1990_cereals.csv.gz", "year": "1994", "rows": 3116}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:49Z", "file": "wholesale_1990_cereals.csv.gz", "year": "1995", "rows": 3113}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:50Z", "file": "wholesale_1990_cereals.csv.gz", "year": "1996", "rows": 4006}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:52Z", "file": "wholesale_1990_cereals.csv.gz", "year": "1997", "rows": 4273}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:53Z", "file": "wholesale_1990_cereals.csv.gz", "year": "1998", "rows": 4371}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:54Z", "file": "wholesale_1990_cereals.csv.gz", "year": "1999", "rows": 4272}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:56Z", "file": "wholesale_1990_cereals.csv.gz", "year": "2000", "rows": 4346}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:57Z", "file": "wholesale_1990_cereals.csv.gz", "year": "2001", "rows": 4332}
+{"step": "ph_more_year", "at": "2026-12-04T11:57:59Z", "file": "wholesale_1990_cereals.csv.gz", "year": "2002", "rows": 4403}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:00Z", "file": "wholesale_1990_cereals.csv.gz", "year": "2003", "rows": 4406}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:02Z", "file": "wholesale_1990_cereals.csv.gz", "year": "2004", "rows": 4481}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:03Z", "file": "wholesale_1990_cereals.csv.gz", "year": "2005", "rows": 4476}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:05Z", "file": "wholesale_1990_cereals.csv.gz", "year": "2006", "rows": 4646}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:06Z", "file": "wholesale_1990_cereals.csv.gz", "year": "2007", "rows": 4585}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:07Z", "file": "wholesale_1990_cereals.csv.gz", "year": "2008", "rows": 4566}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:09Z", "file": "wholesale_1990_cereals.csv.gz", "year": "2009", "rows": 4484}
+{"step": "ph_more_done", "at": "2026-12-04T11:58:09Z", "file": "wholesale_1990_cereals.csv.gz", "rows": 78462}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:11Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "1990", "rows": 1202}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:12Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "1991", "rows": 1038}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:14Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "1992", "rows": 1187}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:15Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "1993", "rows": 1170}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:16Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "1994", "rows": 1279}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:18Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "1995", "rows": 1251}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:19Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "1996", "rows": 1151}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:20Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "1997", "rows": 1178}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:22Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "1998", "rows": 1187}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:23Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "1999", "rows": 1190}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:24Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "2000", "rows": 1217}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:26Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "2001", "rows": 1181}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:27Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "2002", "rows": 1154}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:29Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "2003", "rows": 1182}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:30Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "2004", "rows": 1199}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:31Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "2005", "rows": 1158}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:33Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "2006", "rows": 1164}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:34Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "2007", "rows": 1203}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:35Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "2008", "rows": 1222}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:37Z", "file": "wholesale_1990_rootcrops.csv.gz", "year": "2009", "rows": 1231}
+{"step": "ph_more_done", "at": "2026-12-04T11:58:37Z", "file": "wholesale_1990_rootcrops.csv.gz", "rows": 23744}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:39Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "1990", "rows": 955}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:40Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "1991", "rows": 832}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:42Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "1992", "rows": 915}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:43Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "1993", "rows": 930}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:45Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "1994", "rows": 1010}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:46Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "1995", "rows": 912}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:47Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "1996", "rows": 785}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:49Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "1997", "rows": 825}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:50Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "1998", "rows": 806}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:51Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "1999", "rows": 804}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:53Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "2000", "rows": 809}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:54Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "2001", "rows": 760}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:56Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "2002", "rows": 739}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:57Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "2003", "rows": 742}
+{"step": "ph_more_year", "at": "2026-12-04T11:58:58Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "2004", "rows": 725}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:05Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "2005", "rows": 720}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:06Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "2006", "rows": 714}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:07Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "2007", "rows": 732}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:08Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "2008", "rows": 750}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:10Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "year": "2009", "rows": 778}
+{"step": "ph_more_done", "at": "2026-12-04T11:59:10Z", "file": "wholesale_1990_beans_and_legumes.csv.gz", "rows": 16243}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:12Z", "file": "wholesale_1990_condiments.csv.gz", "year": "1990", "rows": 820}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:13Z", "file": "wholesale_1990_condiments.csv.gz", "year": "1991", "rows": 735}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:14Z", "file": "wholesale_1990_condiments.csv.gz", "year": "1992", "rows": 857}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:15Z", "file": "wholesale_1990_condiments.csv.gz", "year": "1993", "rows": 947}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:17Z", "file": "wholesale_1990_condiments.csv.gz", "year": "1994", "rows": 1031}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:18Z", "file": "wholesale_1990_condiments.csv.gz", "year": "1995", "rows": 913}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:19Z", "file": "wholesale_1990_condiments.csv.gz", "year": "1996", "rows": 805}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:21Z", "file": "wholesale_1990_condiments.csv.gz", "year": "1997", "rows": 820}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:22Z", "file": "wholesale_1990_condiments.csv.gz", "year": "1998", "rows": 831}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:23Z", "file": "wholesale_1990_condiments.csv.gz", "year": "1999", "rows": 849}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:25Z", "file": "wholesale_1990_condiments.csv.gz", "year": "2000", "rows": 874}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:26Z", "file": "wholesale_1990_condiments.csv.gz", "year": "2001", "rows": 848}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:28Z", "file": "wholesale_1990_condiments.csv.gz", "year": "2002", "rows": 862}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:29Z", "file": "wholesale_1990_condiments.csv.gz", "year": "2003", "rows": 870}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:30Z", "file": "wholesale_1990_condiments.csv.gz", "year": "2004", "rows": 892}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:32Z", "file": "wholesale_1990_condiments.csv.gz", "year": "2005", "rows": 883}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:33Z", "file": "wholesale_1990_condiments.csv.gz", "year": "2006", "rows": 870}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:35Z", "file": "wholesale_1990_condiments.csv.gz", "year": "2007", "rows": 861}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:36Z", "file": "wholesale_1990_condiments.csv.gz", "year": "2008", "rows": 872}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:43Z", "file": "wholesale_1990_condiments.csv.gz", "year": "2009", "rows": 894}
+{"step": "ph_more_done", "at": "2026-12-04T11:59:43Z", "file": "wholesale_1990_condiments.csv.gz", "rows": 17334}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:45Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "1990", "rows": 1571}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:47Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "1991", "rows": 1351}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:48Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "1992", "rows": 1541}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:50Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "1993", "rows": 1569}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:51Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "1994", "rows": 1666}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:53Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "1995", "rows": 1548}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:54Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "1996", "rows": 1357}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:56Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "1997", "rows": 1390}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:57Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "1998", "rows": 1445}
+{"step": "ph_more_year", "at": "2026-12-04T11:59:59Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "1999", "rows": 1456}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:01Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "2000", "rows": 1447}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:02Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "2001", "rows": 1406}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:04Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "2002", "rows": 1418}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:05Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "2003", "rows": 1469}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:07Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "2004", "rows": 1488}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:08Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "2005", "rows": 1486}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:10Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "2006", "rows": 1523}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:12Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "2007", "rows": 1628}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:13Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "2008", "rows": 1632}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:15Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "year": "2009", "rows": 1643}
+{"step": "ph_more_done", "at": "2026-12-04T12:00:15Z", "file": "wholesale_1990_fruit_vegetables.csv.gz", "rows": 30034}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:18Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "1990", "rows": 776}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:19Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "1991", "rows": 651}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:20Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "1992", "rows": 772}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:22Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "1993", "rows": 826}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:24Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "1994", "rows": 828}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:25Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "1995", "rows": 804}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:26Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "1996", "rows": 851}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:28Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "1997", "rows": 875}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:29Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "1998", "rows": 872}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:31Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "1999", "rows": 903}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:32Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "2000", "rows": 880}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:33Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "2001", "rows": 839}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:35Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "2002", "rows": 877}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:37Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "2003", "rows": 888}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:38Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "2004", "rows": 886}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:39Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "2005", "rows": 888}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:41Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "2006", "rows": 906}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:42Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "2007", "rows": 984}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:44Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "2008", "rows": 972}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:45Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "year": "2009", "rows": 960}
+{"step": "ph_more_done", "at": "2026-12-04T12:00:45Z", "file": "wholesale_1990_leafy_vegetables.csv.gz", "rows": 17238}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:47Z", "file": "wholesale_1990_fruits.csv.gz", "year": "1990", "rows": 1235}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:49Z", "file": "wholesale_1990_fruits.csv.gz", "year": "1991", "rows": 1222}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:50Z", "file": "wholesale_1990_fruits.csv.gz", "year": "1992", "rows": 1433}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:52Z", "file": "wholesale_1990_fruits.csv.gz", "year": "1993", "rows": 1358}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:53Z", "file": "wholesale_1990_fruits.csv.gz", "year": "1994", "rows": 1483}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:55Z", "file": "wholesale_1990_fruits.csv.gz", "year": "1995", "rows": 1397}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:56Z", "file": "wholesale_1990_fruits.csv.gz", "year": "1996", "rows": 1167}
+{"step": "ph_more_year", "at": "2026-12-04T12:00:58Z", "file": "wholesale_1990_fruits.csv.gz", "year": "1997", "rows": 1148}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:00Z", "file": "wholesale_1990_fruits.csv.gz", "year": "1998", "rows": 1142}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:01Z", "file": "wholesale_1990_fruits.csv.gz", "year": "1999", "rows": 1167}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:03Z", "file": "wholesale_1990_fruits.csv.gz", "year": "2000", "rows": 1244}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:04Z", "file": "wholesale_1990_fruits.csv.gz", "year": "2001", "rows": 1188}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:06Z", "file": "wholesale_1990_fruits.csv.gz", "year": "2002", "rows": 1144}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:07Z", "file": "wholesale_1990_fruits.csv.gz", "year": "2003", "rows": 1254}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:09Z", "file": "wholesale_1990_fruits.csv.gz", "year": "2004", "rows": 1253}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:10Z", "file": "wholesale_1990_fruits.csv.gz", "year": "2005", "rows": 1283}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:12Z", "file": "wholesale_1990_fruits.csv.gz", "year": "2006", "rows": 1290}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:14Z", "file": "wholesale_1990_fruits.csv.gz", "year": "2007", "rows": 1343}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:15Z", "file": "wholesale_1990_fruits.csv.gz", "year": "2008", "rows": 1348}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:17Z", "file": "wholesale_1990_fruits.csv.gz", "year": "2009", "rows": 1345}
+{"step": "ph_more_done", "at": "2026-12-04T12:01:17Z", "file": "wholesale_1990_fruits.csv.gz", "rows": 25444}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:19Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "1990", "rows": 479}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:20Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "1991", "rows": 649}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:22Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "1992", "rows": 665}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:23Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "1993", "rows": 609}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:24Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "1994", "rows": 545}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:26Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "1995", "rows": 530}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:27Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "1996", "rows": 386}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:29Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "1997", "rows": 334}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:30Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "1998", "rows": 283}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:31Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "1999", "rows": 276}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:33Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "2000", "rows": 276}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:34Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "2001", "rows": 238}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:35Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "2002", "rows": 249}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:37Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "2003", "rows": 250}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:38Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "2004", "rows": 276}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:40Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "2005", "rows": 288}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:41Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "2006", "rows": 260}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:43Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "2007", "rows": 261}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:44Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "2008", "rows": 234}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:46Z", "file": "wholesale_1990_commercial_crops.csv.gz", "year": "2009", "rows": 219}
+{"step": "ph_more_done", "at": "2026-12-04T12:01:46Z", "file": "wholesale_1990_commercial_crops.csv.gz", "rows": 7307}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:48Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "1990", "rows": 68}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:49Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "1991", "rows": 62}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:50Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "1992", "rows": 0}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:51Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "1993", "rows": 92}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:53Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "1994", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:54Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "1995", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:55Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "1996", "rows": 94}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:56Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "1997", "rows": 0}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:57Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "1998", "rows": 0}
+{"step": "ph_more_year", "at": "2026-12-04T12:01:58Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "1999", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:00Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "2000", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:01Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "2001", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:02Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "2002", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:03Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "2003", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:05Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "2004", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:06Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "2005", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:07Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "2006", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:08Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "2007", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:09Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "2008", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:11Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "year": "2009", "rows": 96}
+{"step": "ph_more_done", "at": "2026-12-04T12:02:11Z", "file": "wholesale_1990_livestock_and_poultry.csv.gz", "rows": 1564}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:14Z", "file": "wholesale_1990_fish.csv.gz", "year": "1990", "rows": 4787}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:15Z", "file": "wholesale_1990_fish.csv.gz", "year": "1991", "rows": 4263}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:17Z", "file": "wholesale_1990_fish.csv.gz", "year": "1992", "rows": 4634}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:19Z", "file": "wholesale_1990_fish.csv.gz", "year": "1993", "rows": 4063}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:21Z", "file": "wholesale_1990_fish.csv.gz", "year": "1994", "rows": 4208}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:23Z", "file": "wholesale_1990_fish.csv.gz", "year": "1995", "rows": 4229}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:25Z", "file": "wholesale_1990_fish.csv.gz", "year": "1996", "rows": 4001}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:27Z", "file": "wholesale_1990_fish.csv.gz", "year": "1997", "rows": 3715}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:29Z", "file": "wholesale_1990_fish.csv.gz", "year": "1998", "rows": 3969}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:31Z", "file": "wholesale_1990_fish.csv.gz", "year": "1999", "rows": 3990}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:33Z", "file": "wholesale_1990_fish.csv.gz", "year": "2000", "rows": 4111}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:35Z", "file": "wholesale_1990_fish.csv.gz", "year": "2001", "rows": 4159}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:36Z", "file": "wholesale_1990_fish.csv.gz", "year": "2002", "rows": 4228}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:38Z", "file": "wholesale_1990_fish.csv.gz", "year": "2003", "rows": 4208}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:40Z", "file": "wholesale_1990_fish.csv.gz", "year": "2004", "rows": 4286}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:42Z", "file": "wholesale_1990_fish.csv.gz", "year": "2005", "rows": 4230}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:44Z", "file": "wholesale_1990_fish.csv.gz", "year": "2006", "rows": 4267}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:46Z", "file": "wholesale_1990_fish.csv.gz", "year": "2007", "rows": 4234}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:48Z", "file": "wholesale_1990_fish.csv.gz", "year": "2008", "rows": 4165}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:50Z", "file": "wholesale_1990_fish.csv.gz", "year": "2009", "rows": 4264}
+{"step": "ph_more_done", "at": "2026-12-04T12:02:50Z", "file": "wholesale_1990_fish.csv.gz", "rows": 84011}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:53Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2010", "rows": 4485}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:54Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2011", "rows": 4520}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:56Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2012", "rows": 4563}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:57Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2013", "rows": 4586}
+{"step": "ph_more_year", "at": "2026-12-04T12:02:58Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2014", "rows": 3853}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:00Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2015", "rows": 3111}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:01Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2016", "rows": 3173}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:02Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2017", "rows": 3227}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:04Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2018", "rows": 3241}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:05Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2019", "rows": 3492}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:06Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2020", "rows": 3460}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:08Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2021", "rows": 3296}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:09Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2022", "rows": 3168}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:11Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2023", "rows": 3212}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:12Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2024", "rows": 3230}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:13Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2025", "rows": 3247}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:15Z", "file": "wholesale_2010_cereals.csv.gz", "year": "2026", "rows": 2790}
+{"step": "ph_more_done", "at": "2026-12-04T12:03:15Z", "file": "wholesale_2010_cereals.csv.gz", "rows": 60654}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:17Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2010", "rows": 1258}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:18Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2011", "rows": 1234}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:19Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2012", "rows": 1268}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:21Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2013", "rows": 1274}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:22Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2014", "rows": 1307}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:23Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2015", "rows": 1266}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:25Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2016", "rows": 1284}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:26Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2017", "rows": 1271}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:27Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2018", "rows": 1131}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:29Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2019", "rows": 1267}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:30Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2020", "rows": 1237}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:31Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2021", "rows": 1211}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:33Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2022", "rows": 1205}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:34Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2023", "rows": 1359}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:35Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2024", "rows": 1374}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:37Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2025", "rows": 1370}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:38Z", "file": "wholesale_2010_rootcrops.csv.gz", "year": "2026", "rows": 1150}
+{"step": "ph_more_done", "at": "2026-12-04T12:03:38Z", "file": "wholesale_2010_rootcrops.csv.gz", "rows": 21466}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:40Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2010", "rows": 798}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:41Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2011", "rows": 754}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:43Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2012", "rows": 754}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:44Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2013", "rows": 735}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:46Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2014", "rows": 802}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:47Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2015", "rows": 737}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:48Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2016", "rows": 750}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:50Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2017", "rows": 741}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:51Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2018", "rows": 656}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:53Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2019", "rows": 760}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:54Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2020", "rows": 756}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:55Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2021", "rows": 739}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:57Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2022", "rows": 726}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:58Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2023", "rows": 825}
+{"step": "ph_more_year", "at": "2026-12-04T12:03:59Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2024", "rows": 825}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:01Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2025", "rows": 811}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:02Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "year": "2026", "rows": 698}
+{"step": "ph_more_done", "at": "2026-12-04T12:04:02Z", "file": "wholesale_2010_beans_and_legumes.csv.gz", "rows": 12867}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:04Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2010", "rows": 1326}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:06Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2011", "rows": 1332}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:07Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2012", "rows": 1342}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:08Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2013", "rows": 1312}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:10Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2014", "rows": 1458}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:11Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2015", "rows": 1466}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:12Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2016", "rows": 1424}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:14Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2017", "rows": 1405}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:15Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2018", "rows": 1249}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:16Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2019", "rows": 1413}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:19Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2020", "rows": 1399}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:21Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2021", "rows": 1379}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:22Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2022", "rows": 1352}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:23Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2023", "rows": 1427}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:25Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2024", "rows": 1443}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:26Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2025", "rows": 1442}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:28Z", "file": "wholesale_2010_condiments.csv.gz", "year": "2026", "rows": 1211}
+{"step": "ph_more_done", "at": "2026-12-04T12:04:28Z", "file": "wholesale_2010_condiments.csv.gz", "rows": 23380}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:30Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2010", "rows": 1646}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:31Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2011", "rows": 1643}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:32Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2012", "rows": 1714}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:34Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2013", "rows": 1711}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:35Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2014", "rows": 1894}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:37Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2015", "rows": 1851}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:39Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2016", "rows": 1875}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:40Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2017", "rows": 1861}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:41Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2018", "rows": 1682}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:43Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2019", "rows": 1869}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:44Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2020", "rows": 1851}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:46Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2021", "rows": 1823}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:48Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2022", "rows": 1800}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:49Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2023", "rows": 2071}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:51Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2024", "rows": 2084}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:52Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2025", "rows": 2076}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:53Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "year": "2026", "rows": 1740}
+{"step": "ph_more_done", "at": "2026-12-04T12:04:53Z", "file": "wholesale_2010_fruit_vegetables.csv.gz", "rows": 31191}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:55Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2010", "rows": 996}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:57Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2011", "rows": 986}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:58Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2012", "rows": 936}
+{"step": "ph_more_year", "at": "2026-12-04T12:04:59Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2013", "rows": 925}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:00Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2014", "rows": 1051}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:01Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2015", "rows": 949}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:03Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2016", "rows": 939}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:04Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2017", "rows": 935}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:05Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2018", "rows": 823}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:06Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2019", "rows": 930}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:07Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2020", "rows": 962}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:09Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2021", "rows": 855}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:10Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2022", "rows": 896}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:11Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2023", "rows": 1066}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:12Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2024", "rows": 1080}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:13Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2025", "rows": 1080}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:15Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "year": "2026", "rows": 898}
+{"step": "ph_more_done", "at": "2026-12-04T12:05:15Z", "file": "wholesale_2010_leafy_vegetables.csv.gz", "rows": 16307}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:17Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2010", "rows": 1293}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:18Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2011", "rows": 1154}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:20Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2012", "rows": 1179}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:21Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2013", "rows": 1179}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:22Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2014", "rows": 1309}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:25Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2015", "rows": 1261}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:26Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2016", "rows": 1298}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:27Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2017", "rows": 1238}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:29Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2018", "rows": 1083}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:30Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2019", "rows": 1213}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:31Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2020", "rows": 1167}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:33Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2021", "rows": 1208}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:34Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2022", "rows": 1132}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:36Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2023", "rows": 1276}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:37Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2024", "rows": 1290}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:38Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2025", "rows": 1301}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:40Z", "file": "wholesale_2010_fruits.csv.gz", "year": "2026", "rows": 1106}
+{"step": "ph_more_done", "at": "2026-12-04T12:05:40Z", "file": "wholesale_2010_fruits.csv.gz", "rows": 20687}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:42Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2010", "rows": 216}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:43Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2011", "rows": 216}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:44Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2012", "rows": 216}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:45Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2013", "rows": 191}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:46Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2014", "rows": 189}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:48Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2015", "rows": 132}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:49Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2016", "rows": 166}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:50Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2017", "rows": 174}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:51Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2018", "rows": 141}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:53Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2019", "rows": 199}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:54Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2020", "rows": 208}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:55Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2021", "rows": 190}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:56Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2022", "rows": 172}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:58Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2023", "rows": 209}
+{"step": "ph_more_year", "at": "2026-12-04T12:05:59Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2024", "rows": 180}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:00Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2025", "rows": 174}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:01Z", "file": "wholesale_2010_commercial_crops.csv.gz", "year": "2026", "rows": 150}
+{"step": "ph_more_done", "at": "2026-12-04T12:06:02Z", "file": "wholesale_2010_commercial_crops.csv.gz", "rows": 3123}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:03Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2010", "rows": 96}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:04Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2011", "rows": 98}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:05Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2012", "rows": 118}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:07Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2013", "rows": 112}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:08Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2014", "rows": 133}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:09Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2015", "rows": 122}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:10Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2016", "rows": 127}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:11Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2017", "rows": 120}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:12Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2018", "rows": 111}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:13Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2019", "rows": 128}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:14Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2020", "rows": 122}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:15Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2021", "rows": 136}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:16Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2022", "rows": 124}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:17Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2023", "rows": 166}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:18Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2024", "rows": 168}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:19Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2025", "rows": 168}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:20Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "year": "2026", "rows": 140}
+{"step": "ph_more_done", "at": "2026-12-04T12:06:21Z", "file": "wholesale_2010_poultry_eggs.csv.gz", "rows": 2189}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:23Z", "file": "wholesale_2010_fish.csv.gz", "year": "2010", "rows": 4205}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:24Z", "file": "wholesale_2010_fish.csv.gz", "year": "2011", "rows": 4247}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:26Z", "file": "wholesale_2010_fish.csv.gz", "year": "2012", "rows": 4310}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:28Z", "file": "wholesale_2010_fish.csv.gz", "year": "2013", "rows": 4336}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:30Z", "file": "wholesale_2010_fish.csv.gz", "year": "2014", "rows": 4527}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:31Z", "file": "wholesale_2010_fish.csv.gz", "year": "2015", "rows": 4316}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:33Z", "file": "wholesale_2010_fish.csv.gz", "year": "2016", "rows": 4171}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:34Z", "file": "wholesale_2010_fish.csv.gz", "year": "2017", "rows": 3903}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:36Z", "file": "wholesale_2010_fish.csv.gz", "year": "2018", "rows": 3604}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:38Z", "file": "wholesale_2010_fish.csv.gz", "year": "2019", "rows": 3969}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:39Z", "file": "wholesale_2010_fish.csv.gz", "year": "2020", "rows": 3870}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:41Z", "file": "wholesale_2010_fish.csv.gz", "year": "2021", "rows": 4219}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:42Z", "file": "wholesale_2010_fish.csv.gz", "year": "2022", "rows": 4094}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:44Z", "file": "wholesale_2010_fish.csv.gz", "year": "2023", "rows": 4162}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:46Z", "file": "wholesale_2010_fish.csv.gz", "year": "2024", "rows": 4346}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:47Z", "file": "wholesale_2010_fish.csv.gz", "year": "2025", "rows": 4352}
+{"step": "ph_more_year", "at": "2026-12-04T12:06:49Z", "file": "wholesale_2010_fish.csv.gz", "year": "2026", "rows": 3618}
+{"step": "ph_more_done", "at": "2026-12-04T12:06:49Z", "file": "wholesale_2010_fish.csv.gz", "rows": 70249}
+{"step": "br_anp_skip", "at": "2026-12-04T12:31:32Z", "file": "ca-2009-01"}
+{"step": "br_anp_done", "at": "2026-12-04T12:39:56Z", "file": "ca-2009-02", "rows": 12801}
+{"step": "br_anp_done", "at": "2026-12-04T12:40:07Z", "file": "ca-2010-01", "rows": 11012}
+{"step": "br_anp_done", "at": "2026-12-04T12:40:35Z", "file": "ca-2010-02", "rows": 21235}
