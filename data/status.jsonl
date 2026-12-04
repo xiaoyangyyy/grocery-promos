@@ -2278,3 +2278,37 @@
 {"step": "mn_weekly_file", "at": "2026-12-04T05:21:34Z", "table": "DT_NSO_0600_001V4.px", "rows": 38271}
 {"step": "mn_weekly_done", "at": "2026-12-04T05:21:34Z", "rows": 38271}
 {"step": "br_done", "at": "2026-12-04T05:35:28Z", "rows": 11929}
+{"step": "mu_done", "at": "2026-12-04T05:56:06Z", "rows": 6531, "months": 178}
+{"step": "ps_bulletins", "at": "2026-12-04T06:00:26Z", "years": [2023, 2022, 2021, 2020, 2019], "ids": ["2699", "2663", "2608", "2563", "2521"]}
+{"step": "ps_year", "at": "2026-12-04T06:00:28Z", "year": 2023, "rows": 775}
+{"step": "ps_year", "at": "2026-12-04T06:00:30Z", "year": 2022, "rows": 775}
+{"step": "ps_year", "at": "2026-12-04T06:00:33Z", "year": 2021, "rows": 787}
+{"step": "ps_year", "at": "2026-12-04T06:00:34Z", "year": 2020, "rows": 787}
+{"step": "ps_year", "at": "2026-12-04T06:00:36Z", "year": 2019, "rows": 819}
+{"step": "ps_done", "at": "2026-12-04T06:00:36Z", "rows": 3943, "years": 5}
+{"step": "ps_bulletins", "at": "2026-12-04T06:02:01Z", "years": [2023, 2022, 2021, 2020, 2019], "ids": ["2699", "2663", "2608", "2563", "2521"]}
+{"step": "ps_year", "at": "2026-12-04T06:02:03Z", "year": 2023, "rows": 775}
+{"step": "ps_year", "at": "2026-12-04T06:02:05Z", "year": 2022, "rows": 775}
+{"step": "ps_year", "at": "2026-12-04T06:02:07Z", "year": 2021, "rows": 787}
+{"step": "ps_year", "at": "2026-12-04T06:02:08Z", "year": 2020, "rows": 787}
+{"step": "ps_year", "at": "2026-12-04T06:02:10Z", "year": 2019, "rows": 819}
+{"step": "ps_done", "at": "2026-12-04T06:02:10Z", "rows": 3943, "years": 5}
+{"step": "fr_done", "at": "2026-12-04T06:09:32Z", "rows": 33540, "stations": 9834, "products": ["E10", "E85", "GPLc", "Gazole", "SP95", "SP98"]}
+{"step": "it_done", "at": "2026-12-04T06:13:47Z", "rows": 92848, "products": ["BCHVO", "Benzina", "Benzina 100 ottani", "Benzina 102 Ottani", "Benzina Energy 98 ottani", "Benzina Plus 98", "Benzina Shell V Power", "Benzina Speciale 98 Ottani", "Benzina WR 100", "Benzina speciale", "Blu Diesel Alpino", "Blue Diesel", "Blue Super", "Diesel HVO", "Diesel HVO Energy", "Diesel Shell V Power", "DieselMax", "E-DIESEL", "Excellium Diesel", "Excellium diesel", "F-101", "F101", "GASOLIO HVO", "GNL", "GP DIESEL", "GPL", "Gasolio", "Gasolio Alpino", "Gasolio Artico", "Gasolio Artico Igloo", "Gasolio Bio HVO", "Gasolio Ecoplus", "Gasolio Energy D", "Gasolio Gelo", "Gasolio HVO", "Gasolio Oro Diesel", "Gasolio Plus", "Gasolio Premium", "Gasolio Prestazionale", "Gasolio artico", "Gasolio speciale", "HVO", "HVO Energy Diesel", "HVO Future", "HVO eco diesel", "HVO100", "HVOlution", "HVOvolution", "Hi-Q Diesel", "HiQ Perform B100 Ottani", "HiQ Perform+", "L-GNC", "Metano", "REHVO", "S-Diesel", "Supreme Diesel", "V-Power", "V-Power Diesel", "Verde speciale"], "stations": 23961}
+{"step": "us_done", "at": "2026-12-04T06:18:21Z", "rows": 155}
+{"step": "lk_done", "at": "2026-12-04T06:18:27Z", "rows": 51962, "products": 122, "weeks": 468}
+{"step": "us_meat_done", "at": "2026-12-04T06:20:12Z", "rows": 763}
+{"step": "us_skip", "at": "2026-12-04T06:20:12Z", "path": "D:\\555\\grocery-promos\\data\\US\\produce_prices.csv.gz"}
+{"step": "no_done", "at": "2026-12-04T06:55:13Z", "rows": 966}
+{"step": "ws_miss", "at": "2026-12-04T07:04:50Z", "url": "https://www.sbs.gov.ws/documents/economics/Local_Market_Survey/2026/09_Sept_tables.xlsx", "error": "ReadTimeout"}
+{"step": "ws_miss", "at": "2026-12-04T07:05:30Z", "url": "https://www.sbs.gov.ws/documents/economics/Local_Market_Survey/2026/10_Oct_tables.xlsx", "error": "ReadTimeout"}
+{"step": "ws_files", "at": "2026-12-04T07:05:30Z", "count": 0}
+{"step": "ws_files", "at": "2026-12-04T08:22:11Z", "count": 2}
+{"step": "ws_file", "at": "2026-12-04T08:22:11Z", "url": "2026/09_Sept_tables.xlsx", "rows": 155}
+{"step": "ws_file", "at": "2026-12-04T08:22:11Z", "url": "2026/10_Oct_tables.xlsx", "rows": 155}
+{"step": "ws_done", "at": "2026-12-04T08:22:11Z", "rows": 166, "files": 2}
+{"step": "vu_done", "at": "2026-12-04T08:24:21Z", "rows": 116}
+{"step": "dk_table", "at": "2026-12-04T08:42:55Z", "table": "ENERGI1", "rows": 115}
+{"step": "dk_table", "at": "2026-12-04T08:43:00Z", "table": "ENERGI3", "rows": 69}
+{"step": "dk_done", "at": "2026-12-04T08:43:00Z", "rows": 184}
+{"step": "hk_done", "at": "2026-12-04T08:47:32Z", "rows": 447}
